@@ -1,0 +1,5 @@
+# Visas
+
+ARRETE:
+Vu La Charte de la Transition ; Vu la Loi Organique L/91/002/CTRN du 23 Décembre 1991, portant Charte des Partis Politiques; Vu l’Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu Le Décret D/2021/261/PRG/CNRD/SGG du 30 Décembre 2021, portant Attributions et Organisation du Ministère de l’Administration du Territoire et de la Décentralisation ; Vu Le Décret D/2022/387/PRG/CNRD/SGG du 20 Août 2022, portant nomination du Premier Ministre, Chef du Gouvernement de la Transition ; Vu le Décret D/2022/548/PRG/CNRD/SGG du 18 Novembre 2022, modifiant la Structure du Gouvernement de la Transition; Vu Le Décret D/2022/549/PRG/CNRD/SGG du 18 Novembre 2022, portant nomination du Ministre de l’Administration du Territoire et de la Décentralisation ; Vu Le Communiqué N°01 du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défenses et de Sécurité; Vu la demande déposée par la structure.
+ARRETE:

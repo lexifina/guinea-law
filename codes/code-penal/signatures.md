@@ -1,0 +1,4 @@
+# Signatures
+
+Conakry le 31 décembre 1998 LE PRESIDENT DE LA REPUBLIQUE
+- GENERAL LANSANA CONTE -

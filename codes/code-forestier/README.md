@@ -1,8 +1,8 @@
-# Ordonnance n° 081/PRG/SGG/89 du 20 décembre 1989 portant Code forestier
+# Loi du 22 juin 1999 nº L99/013/AN adoptant et promulgant la loi portant code forestier
 
-- Source : FAOLEX (FAO Legal Database), record LEX-FAOC001969, <https://faolex.fao.org/en/documents/LEX-FAOC001969/ordonnance-n-081-prg-sgg-89-portant-code-forestier-gin-1989>
-- Fichier : <https://faolex.fao.org/docs/pdf/gui1969.pdf>
-- Date : 1989-12-20 (date du texte selon la fiche FAOLEX (date_of_text), l’intitulé ne la donnant pas ; la date de publication au Journal officiel n’est pas donnée par la source)
+- Source : FAOLEX (FAO Legal Database), record LEX-FAOC017184, <https://faolex.fao.org/en/documents/LEX-FAOC017184/loi-n-l99-013-an-adoptant-et-promulgant-la-loi-portant-code-gin-1999>
+- Fichier : <https://faolex.fao.org/docs/pdf/gui17184.pdf>
+- Date : 1999-06-22 (date du texte selon la fiche FAOLEX (date_of_text), l’intitulé ne la donnant pas ; la date de publication au Journal officiel n’est pas donnée par la source)
 - Texte : couche texte fournie par l’éditeur sur un document numérisé (non relue)
-- Unités : 93 articles
+- Unités : 124 articles
 - Version : texte d’origine publié par la source ; les modifications ultérieures ne sont pas appliquées.

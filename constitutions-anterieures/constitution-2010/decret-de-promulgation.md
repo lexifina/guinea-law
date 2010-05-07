@@ -1,0 +1,12 @@
+# Décret de promulgation
+
+REPUBUQUE DE GUINEE Travail- Justice - Solidarité PRESIDENCE DE LA REPUBUQUE CONSEIL NATIONAL POUR LA DEMOCRATIE ET LE DEVELOPPEMENT SECRETARIAT GENERAL DU GOUVERNEMENT DECRET D/ 068/PRG/CNDD/SGPRG/2010 Promulguant la Constitution adoptée par le Conseil National de Transition le 19 avril 2010 LE PRESIDENT DE LA TRANSITION, PRESIDENT DE LA REPUBLIQUE PAR INTERIM Vu le Communiqué n°001/CNDD/2008 du 23 décembre 2008, portant prise effective du pouvoir par le Conseil National pour la Démocratie et le Développement (CNDD), Suspension de la Constitution et dissolution du Gouvernement ;
+Vu l’Ordonnance n°006/PRG/CNDD/2008 du 29 Décembre 2008, portant création d’un poste de Premier Ministre ;Vu l’Ordonnance n°001/PRG/CNDD/SGPRG/2010 du 09 février 2010, portant création du Conseil National de la Transition (CNT) ; Vu l’Ordonnance n°006/PRG/CNDD/SGPRG/2010 du 05 mai 2010, portant attributions et composition du Conseil National de la Transition (CNT) ;
+Vu le Procès Verbal de la Réunion du CNDD en date du 06 janvier 2010 désignant Monsieur le Ministre de la Défense Nationale, 2ème Vice- Président du CNDD comme Président de la République par intérim ;
+Vu les Accords de Ouagadougou en date du 15 janvier 2010, désignant Monsieur le Ministre de la Défense Nationale, 2ème Vice- Président du CNDD comme Président de la République par intérim, Président de la Transition ;Vu le Décret n°001/PRG/CNDD/SGPRG/2010 du 19 janvier 2010, portant nomination du Premier Ministre, Chef du Gouvernement d’Union Nationale de la Transition ;
+Vu le Décret n°003/PRG/CNDD/SGPRG/2010 du 03 Février 2010, portant restructuration du Gouvernement ;
+Vu le Décret n°004/PRG/CNDD/SGPRG/2010 du 09 Février 2010, portant nomination de la Présidente et des Deux Vice- Présidents du Conseil National de Transition (CNT) ; Vu le Décret n°014/PRG/CNDD/SGPRG/2010 du 07 Mars 2010, portant nomination des membres statutaires du Conseil National de Transition (CNT) ;
+Vu la lettre de mission du Conseil National de Transition, en date du 18 Février 2010 ; DECRETE :
+Article 1er : La Constitution adoptée par le Conseil National de Transition le 19 avril 2010 est promulguée dans la teneur qui suit :
+Article 2 : Le présent décret qui prend effet à compter de sa date de signature sera enregistré et publié au Journal Officiel de la République.
+Conakry, le 07 Mai 2010 Général de Brigade Sékouba KONATE Président de la Transition Président de la République par Intérim Ministre de la Défense Nationale

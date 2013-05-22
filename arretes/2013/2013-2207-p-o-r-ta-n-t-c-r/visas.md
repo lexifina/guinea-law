@@ -1,0 +1,24 @@
+# Visas
+
+ARRETE A/2013/2207/MDB/CAB/SGG DU 22 MAI 2013, P O R TA N T C R EA T I O N DES C OMM I S S I O N S P R E F E C T O R A L E S D'A G R EM E N T D E S ORGANISATIONS PROFESSIONNELLES AGRICOLES ET CONDITIONS DE LEUR PARTICIPATION AUX ELECTIONS DE MEMBRES DES CHAMBRES REGIONALES D'AGRICULTURE.
+LE MINISTRE, Vu la Loi Fondamentale; Vu la Loi U94/037/CTRN du 28 Decembre 1994, portant Scission de la Chambre de Commerce, d'lndustrie et d'Agriculture de Guinee en deux entites distinctes; Vu la Loi L/95/031/CTRN du 30 Juin 1995, portant Creation de la
+a Chambre Nationale d'Agriculture et des Chambres Regionales
+d'Agriculture de Guinee comme Etablissements Publics Caractere professionnel ; Vu le Decret D/95/190/PRG/SGG du 03 Janvier 1995, portant organisation et modalites de fonctionnement de la Chambre Nationale d'Agriculture et des Chambres Regionales d'Agriculture de Guinee ; Vu le Decret D/2011/043/PRG/SGG du 25 Fevrier 2011, portant Attribution et Organisation du Ministere de !'Agriculture; Vu les Decrets D/2012/109/PRG/5GG du 05 Octobre 2012, D/2012/121/PRG/5GG du 08 Novembre 2012 et D/2012/127/PRG/SGG d u 26 Novembre 2012, portant Remaniement partiel du Gouvernement.
+A RRETE: Article 1 : CREATION ET COMPOSITION II est cree dans chaque prefecture une commission d'agrement des organisations professionnelles agricoles (OPA) comprenant: President: Le Directeur Prefectoral ou Communal de !'Agriculture; Vice-President: Le Directeur prefectoral de l'Elevage; Secretaire : Le chef de la section prefectorale ou communale de !'agriculture; Membres: " Le responsable prefectoral ou communal de la peche et de !'aquaculture
+"Le directeur prefectoral ou communal de l'environnement; "Le Directeur prefectoral des micro-realisations; " Deux Representants des structures d'appui aux Organisations Professionnelles Agricoles designes par le DPA ou le DPC parmi les agents intervenants dans les projets, les ONG et les services techniques du MA ou du MPA; " Un representant de l'antenne prefectorale de la chambre d'agriculture. Article 2: TENUE DU REGISTRE DE RECENSEMENT Les Directeurs Prefectoraux et Communaux de !'Agriculture
+a ouvriront leur niveau, un registre ou seront recenses les a groupements de base vises !'article 3 ci-dessous ayant depose
+une demande de participation aux elections des Chambres Regionales de l'Agriculture. ..Ge registre comprendra le nom du groupement, la date de depot de la demande, le nom du district/quartier et de la Commune Rurale et/ou de la Commune Urbaine ou est situe son siege, son domaine d'activites, le nombre de membres, le nom du President. Le registre comprendra, en outre, un espace pour mentionner l'avis de la commission d'agrement des organisations professionnelles agricoles. Article 3: PARTICIPATION
+a Seuls sont habilites participer aux elections aux Chambres
+Regionales d'Agriculture, les groupements ou producteurs individuels agrees ayant plus de six mois d'existence et operationnels sur le terrain. Article 4: EXAMEN DES DEMANDES DE PARTICIPATION 4.1. Les demandes de participation aux elections aux Chambres Regionales d'Agriculture sont examinees par la commission d'agrement. Les groupements dont les demandes sont visees par une structure d'appui (service du Ministere de !'Agriculture ou du Ministere de la Peche et de !'Aquaculture, ou projet ou Organisation Non Gouvernementale (ONG) relevant desdits
+departements), sont automatiquement agrees a participer aux elections aux Chambres Regionales d'Agriculture. Les groupements des chasseurs sont exclus. 4.2. Pour les grot1pements enregistres comme cooperative au sens de la Loi L/2005/014/AN du 4 Juillet 2005, adoptant et
+a promulguant les lois regissant les groupements economiques a caractere cooperatif, les mutuelles caractere non financier et les
+cooperatives. La commission s'assurera de leur existence effective et de leur conformite avec !'article 9 du Decret 0/95/190 du 03 Juillet 1995 selon lequel l'OPA doit comprendre des
+a producteurs agricoles et avoir un objet principal lie l'activite
+agricole. 4.3 Les groupement6 de chasseurs sont exclus des operations
+a electorales des CA conformement !'article 9 du Decret 0/95/190
+du 03 Juillet 1995. Article 5 : COLLEGE ELECTORAL DES ORGANISATIONS PAYSANNES La liste Ides delegues consulaires designes par les OPA
+a reconnues par la commissipn comme etant aptes participer aux a elections aux Chambres Regionales d'Agriculture, est transmise
+la commission prefectorale ·electorale pour constituer le college electoral des organisations professionnelles. Article 6: VALEUR JURIDIQUE DES DECISIONS DE LA COMMISSION
+a Les decisions de la commission doivent etre prises la majorite
+absolue des membres de la commission. En cas d'egalite des voix, la voix du president est preponderante. Les deliberations de la commission sont consignees dans un proces-verbal et les
+a decisions sont reportees dans le registre mentionne !'Article 1.

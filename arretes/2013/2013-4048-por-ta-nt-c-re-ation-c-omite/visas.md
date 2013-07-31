@@ -1,0 +1,11 @@
+# Visas
+
+ARRETE A/2013/4048/PRG/CAB/SGG DU 31 JUILLET
+2013, POR TA NT
+C RE ATION D'UN C OMITE
+D'INSTRUCTION DES DEMANDES DE LICENCES DE
+PECHE INDUSTRIELLE ET SEMI INDUSTRIELLE
+LE MINISTRE DIRECTEUR DE CABINET,
+Vu la Constitution
+Vu le Code de conduite pour une peche responsable adopte par
+la Conference de la FAO, le 31 Octobre 1995, notamment en son

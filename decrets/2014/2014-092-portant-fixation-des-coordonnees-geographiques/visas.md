@@ -1,0 +1,13 @@
+# Visas
+
+JO Avril 2014 JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE DECRET D/2014/092/PRG/SGG DU 11 AVRIL 2014, PORTANT FIXATION DES COORDONNEES GEOGRAPHIQUES DES POINTS SERVANT AU TRACE DES LIGNES DE BASE ET DES LIMITES EXTERIEURES DES ZONES MARITIMES SOUS SOUVERAINETE OU SOUS JURIDICTION DE LA REPUBLIQUE DE GUINEE.
+LE PRESIDENT DE LA REPUBLIQUE, Vu la Constitution ;
+Vu la Convention des Nations Unies sur le Droit de la Mer adoptée par l'Assemblée Générale le 10 Décembre 1982, ratifiée par la République de Guinée le 6 Septembre 1985, et entrée en vigueur le 16 Novembre 1994 ;
+Vu le Dispositif de la sentence arbitrale rendue le 14 Février 1985 établissant une limite latérale unique du plateau continental, et des eaux maritimes surjacentes entre la République de Guinée et la République de Guinée Bissau ;
+Vu l'Accord-cadre de coopération sous régionale entre les Gouvernements de la République du Cap-Vert, de la République de Gambie, de la République de Guinée, de la République de Guinée-Bissau, de la République Islamique de Mauritanie et de la République du Sénégal sur la fixation des limites extérieures du plateau continental au-delà de 200 milles marins, signé à New-York le 21 Septembre 2010 ;
+Vu l'Accord de Coopération Technique et Financière entre les Gouvernements de la République du Cap-Vert, de la République de Gambie, de la République de Guinée, de la République de Guinée-Bissau, de la République Islamique de Mauritanie et de la République du Sénégal d'une part, et le Royaume de Norvège d'autre part, en vue de l'appui que la Norvège entend les fournir aux fins de la fixation des limites extérieures du plateau continental au-delà des 200 milles marins, signé à New-York le 21 Septembre 2010, ainsi que le Protocole additionnel à ce dernier Accord, signé à New York, le 20 Septembre 2011 ;
+Vu l'Accord entre le Gouvernement de la République de Guinée et le Gouvernement de la République de Sierra Leone sur les demandes à présenter à la Commission des limites du Plateau continental signé à Freetown le 24 Mars 2012 ;
+Vu le Décret D/1980/336/PRG du 30 Juillet 1980, portant Limitation des Eaux Territoriales de la République Populaire Révolutionnaire de Guinée ;
+Vu les Conclusions issues des réunions du Comité de liaison des Commissions Nationales sur la fixation des limites extérieures du plateau continental au-delà de 200 milles marins tenues en 2009, 2010, 2011, 2012, 2013 et 2014 à Mindelo et Praia (République du Cap Vert);
+Considérant la configuration de la côte qui, par endroits, en République de Guinée, est profondément échancrée et découpée ou relativement rectiligne ;
+DECRETE :

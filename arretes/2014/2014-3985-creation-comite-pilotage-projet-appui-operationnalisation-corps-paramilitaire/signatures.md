@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 10 Septembre 2014
+Hadja Kadiatou N'DIAYE
+MINISTERE DE L'ACTION SOCIALE, DE LA PROMOTION FEMININE ET DE L'ENFANCE

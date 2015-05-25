@@ -1,7 +1,7 @@
-# ORDONNANCE N° 094/PRG/SGG DU 28 NOVEMBRE 1990, PORTANT ADOPTION ET PROMULGATION DU CODE DES DOUANES DE LA
+# Loi L/2015/007/AN du 25 mai 2015 portant Code des douanes de la République de Guinée
 
-- Source : site officiel apip.gov.gn, <https://apip.gov.gn/wp-content/uploads/2025/03/CODE-DES-DOUANES.pdf>
-- Date : 1990-11-28 (date du texte (signature), d’après son intitulé ; la date de publication au Journal officiel n’est pas donnée par la source)
-- Texte : PDF natif
-- Unités : 332 articles
-- Version : texte d’origine publié par la source ; les modifications ultérieures ne sont pas appliquées.
+- Source : Journal officiel de la République de Guinée, numéro spécial « Code des douanes 2015 » (édition juin 2015), copie publiée par la Direction générale des impôts, <https://dgi.gov.gn/wp-content/uploads/2017/10/Code-des-douanes-2015.pdf>
+- Fichier : <https://dgi.gov.gn/wp-content/uploads/2017/10/Code-des-douanes-2015.pdf>
+- Date : 2015-05-25 (date du texte dans son intitulé (adoption) ; la date de publication au Journal officiel n’est pas donnée par la source)
+- Texte : couche texte du PDF du Journal officiel (pages imprimées deux par feuille, remises dans l’ordre ; sommaire, pages 02 à 05, omis)
+- Unités : 467 articles

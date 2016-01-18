@@ -1,0 +1,5 @@
+# Visas
+
+JO Janvier 2016 JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE 21 Vu la Constitution;
+DECRETE:
+er

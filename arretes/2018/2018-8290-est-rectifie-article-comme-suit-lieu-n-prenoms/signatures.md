@@ -1,0 +1,6 @@
+# Signatures
+
+Conakry, le 29 Avril 2022
+Or Diaka SIOIBE
+MINISTERE DU TRAVAIL ET DE LA FONCTION PU-
+BLIQUE

@@ -1,0 +1,7 @@
+# Signatures
+
+Conakry le 19 Décembre 2020
+Pour la Pléinière
+Le Secrétaire de Séance
+Le Président de Séance
+Le 2éme Secrétaire Parlementaire Président de l'Assemblée Nationale

@@ -1,0 +1,10 @@
+# Visas
+
+DECRET D/2021/057/PRG/SGG DU 11 FEVRIER 2021, PORTANT CREATION DE LA SOCIETE NATIONALE D'IMPORTATION DE PETROLES (SONIP).
+LE PRESIDENT DE LA REPUBLIQUE,
+Vu la Constitution ; Vu la Loi L/2000/008/AN du 05 Mai 2000, ratifiant le Traité relatif à l'Organisation pour l'Harmonisation en Afrique du Droit des Affaires (OHADA) ; Vu le Protocole d'Accord du 18 Mai 1990 et son Avenant no.1 du 15 Mai 1992, tel que ratifié et promulgué par la Loi L/92/036/CTRN du 03 Septembre 1992; Vu la Loi organique L/2012/012/CNT du 06 Août 2012, relative aux Lois de Finances; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu la Loi L/2017/056/AN du 08 Décembre 2017, modifiant certaines dispositions de la Loi L/2016/075/AN du 30 Décembre 2016, portant Gouvernance Financière des Sociétés et Etablissements Publics en République de Guinée ; Vu la Loi L/2021/002/AN du 04 Février 2021, instituant un Monopole d'Importation des Produits Pétroliers en République de Guinée ; Vu le Décret D/2018/116/PRG/SGG du 13 Juillet 2018, portant Organisation de la Présidence de la République ; Vu le Décret D/2018/239/PRG/SGG du 28 Septembre 2018, fixant les conditions d'application de la Loi L/2017/056/AN du 08 Décembre 2017, portant Gouvernance Financière des Sociétés et Etablissements Publics ; Vu le Décret D/2018/307/PRG/SGG du 07 Décembre 2018, portant Attributions et Organisation du Ministère de l'Economie et des Finances; Vu le Décret D/2021/014/PRG/SGG du 15 Janvier 2021, portant nomination du Premier Ministre, Chef du Gouvernement ; Vu le Décret D/2011/015/PRG/SGG du 18 Janvier 2021, portant Structure du Gouvernement ; Vu les D/2021/017, 018, 024 et 028/PRG/SGG des 19, 21, 23 et 27 Janvier 2021, portant respectivement Composition partielle du Gouvernement.
+Spécial Textes Législatifs et Règlementaires Mai 2021
+JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE
+30
+DECRETE :
+TITRE I: DISPOSITIONS GENERALES FORME- DENOMINATION- OBJET- SIEGE - TUTELLE

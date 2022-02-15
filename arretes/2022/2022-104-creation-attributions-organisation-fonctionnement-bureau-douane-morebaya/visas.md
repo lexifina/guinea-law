@@ -1,0 +1,7 @@
+# Visas
+
+ARRETE A /2022/104/MB/DGD/SGG DU 15 FEVRIER 2022, PORTANT CREATION, ATTRIBUTIONS, ORGANISATION ET FONCTIONNEMENT DU BUREAU DE DOUANE DE MOREBAYA
+LE MINISTRE,
+Vu la Charte de la Transition, Vu le Code des Douanes, notamment en ses Articles 60, 61 et62; Vu la Loi U2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu le Communiqué N°001 du Comité National du Rassemblement pour le Développement (CNRD) du 05 Septembre 2021, portant prise Effective du Pouvoir par les Forces de Défense et de Sécurité ; Vu !'Ordonnance O/2021/001/PRG/CNRD du 16 Septembre 2021, portant prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021; Vu le Décret D/2011/152/PRG/SGG du 08 Mai 2011, portant Erection de la Direction Nationale des Douanes en Direction Générale; Vu le Décret D/2021/008/PRG/CNRD du 06 Octobre 2021 , portant nomination du Premier Ministre, Chef du Gouvernement de la Transition ; Vu le Décret D/2021/011/PRG/CNRD du 08 Octobre 2021 , portant structure du Gouvernement de Transition ; Vu le Décret D/2021/055/PRG/CNRD du 29 Octobre 2021, portant nomination du Ministre du Budget; Vu le Décret D/2022/064/PRG/CNRD/SGG du 27 Janvier 2022, portant Attributions et Organisation du Ministère du Budget; Vu !'Arrêté A/2011/8144/MB/CAB/SGG du 11 Décembre 2011, portant attributions et organisation de la Direction Générale des Douanes ; Vu les nécessités de service,
+ARRETE:
+CHAPITRE PREMIER: CREATION

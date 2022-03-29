@@ -1,0 +1,6 @@
+# Visas
+
+ARRETE A/2022/376/MJS/CAB/SGG DU 29 MARS 2022, PORTANT DELEGATION DE POUVOIRS A LA FEDERATION GUINEENNE DE PELOTE BASQUE.
+LE MINISTRE,
+Vu la Charte de la Transition ; Vu la Loi L/2018//025/AN du 03 Juillet 2018, portant Organisation Générale de l’Administration Publique ; Vu le Communiqué N°001 du Comité National du Rassemblement pour leDéveloppement (CNRD), du 05 Septembre 2021, portant prise effective du pouvoir par les Forces de Défense et de Sécurité ; l’Ordonnance 0/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant Prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021; Vu le Décret D/2021/127/PRG/SGG du 18 Mai 2021, portant promulgation de la Loi L/2021/0018/AN du 07 Mai 2021; Vu le Décret D/2021/008/PRG/CNRD/SGG du 06 Octobre 2021, portant Nomination du Premier Ministre, Chef du Gouvernement ; Vu le Décret D/2021/011/PRG/CNRD/SGG du 08 Octobre 2021, portant Structure du Gouvernement ; Vu le Décret D/2021/0061/PRG/CNRD/SGG du 02 Novembre 2021, portant nomination du Ministre de la Jeunesse et des Sports ; Vu le Décret D/2022/0035/PRG/CNRD/SGG du 19 Janvier 2022, portant Attribution et organisations du Ministère de la
+CHAPITRE I: DISPOSITIONS GENERALES :

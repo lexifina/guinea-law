@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 27 Avril 2022
+Dr Lanciné CONDE
+MINISTERE DE LA SANTE ET DE L'HYGIENE PUBLIQUE

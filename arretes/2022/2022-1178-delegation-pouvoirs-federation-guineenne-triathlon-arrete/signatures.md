@@ -1,0 +1,6 @@
+# Signatures
+
+Conakry, le 02 Juin 2022
+P/ le Ministre P.O Le Secrétaire Général
+Mohamed Billy KABA
+MINISTERE DES INFRASTRUCTURES ET DES TRANSPORTS; MINISTERE DES MINES ET DE LA GEOLOGIE

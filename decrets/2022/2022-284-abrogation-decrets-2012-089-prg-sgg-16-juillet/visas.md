@@ -1,0 +1,10 @@
+# Visas
+
+DECRET D/2022/284/PRG/CNRD/SGG DU 13 JUIN 2022, PORTANT ABROGATION DES DECRETS D/2012/089/ PRG/SGG DU 16 JUILLET 2012, PORTANT CESSION DES
+JO Juin 2022
+JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE
+397
+ACTIFS D'UNE PARTIE DU COMPLEXE TEXTILE DE SANOYAH A LA SOCIETE HOLDIPI ET D/2017/034/PRG/SGG DU 03 FEVRIER 2017, PORTANT ATTRIBUTION DU LOT 3 DU COMPLEXE TEXILE DE SANOYAH A LA SOCIETE HYDROMIN INTERNATIONAL.
+LE PRESIDENT DE LA TRANSITION,
+Vu la Charte de la Transition ; Vu la Loi L/2001/018/AN du 23 Octobre 2001, portant sur la Réforme des Entreprises Publiques et le Désengagement de l'Etat; Vu l'Ordonnance O/2021/001PRG/CNRD/SGG du 17 Septembre 2021, portant Prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021; Vu le Décret D/2001/105/PRG/SGG du 26 Décembre 2001, portant Application de la Loi sur la réforme des Entreprises Publiques et le Désengagement de l'Etat ; Vu le Décret D/2011/158/PRG/SGG du 23 Mai 2011, portant retour dans le Portefeuille de l'Etat de certaines unités industrielles et autorisation de leur privatisation ; Vu le Décret D/2011/176/PRG/SGG en date du 06 Juin 2011, portant Application de la Loi L/2001/018/AN du 23 Octobre 2001 ; Vu le Décret D/2021/008/PRG/CNRD/SGG du 06 Octobre 2021, portant Nomination du Premier Ministre, Chef de Gouvernement ; Vu le Décret D/2021/011/PRG/CNRD/SGG du 08 Octobre 2021, portant Structure du Gouvernement ; Vu le Décret D/2021/051/PRG/CNRD du 27 Octobre 2021, portant Nomination du Ministre du Commerce, de l'Industrie et des Petites et Moyennes Entreprises ; Vu le Communiqué N° O01/2021/PRG/CNRD/SGG du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité, Vu le Rapport en date du 09 Juin 2022, produit par la Commission instituée par le Ministre du Commerce, de l'Industrie et des Petites et Moyennes Entreprises pour évaluer les Activités des Sociétés HOLDIPI (Holding d'Investissement et de Participation Industrielle) et HYDROMIN INTERNATIONAL sur le complexe textile de Sanoyah conformément aux différentes conventions;
+DECRETE :

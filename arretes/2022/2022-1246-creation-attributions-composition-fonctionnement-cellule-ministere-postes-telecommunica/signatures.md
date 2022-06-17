@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 24 Juin 2022
+Alpha Bacar BARRY
+MINISTERE DU TRAVAIL ET DE LA FONCTION PUBLIQUE

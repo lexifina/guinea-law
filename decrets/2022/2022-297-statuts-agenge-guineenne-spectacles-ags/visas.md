@@ -1,0 +1,12 @@
+# Visas
+
+DECRET D/2022/297/PRG/CNRD/SGG DU 20 JUIN 2022, PORTANT STATUTS DE L'AGENGE GUINEENNE DE SPECTACLES « AGS ».
+Vu la Charte de la Transition ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu le Communique N° 001 du 05 Septembre 2021, du CNRD, portant Prise Effective du pouvoir par les Forces de Défense et de Sécurité ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant prorogation des Lois Nationales, des Conventions, Traites et Accords Internationaux en vigueur ; Vu le Décret D/2021/008/PRG/CNRD/SGG du 06 Octobre 2021, portant Nomination d'un Premier Ministre Chef du Gou-
+LE PRESIDENT DE LA REPUBLIQUE,
+Vu la Charte de la Transition ; Vu la Loi L/2012/CNT du 06 Août 2012, Portant Loi Organique Relative aux Lois des Finances; Vu la Loi L/2017/056/AN Modifiant Certaines Dispositions de la Loi L/2016/075/AN du 30 Décembre 2016, Portant Gouvernance Financière des Sociétés et Etablissements Publics en République de Guinée ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, Portant Organisation Générale de l'Administration Publique ;
+JO Juin 2022
+JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE
+406
+Vu le Communiqué N°01/2021/ du 05 Septembre 2021, portant Prise Effective du pouvoir par les Forces de Défense et de Sécurité ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, Portant prorogation des Lois Nationales, des Conventions Traités et Accords Internationaux ; Vu le Décret D/2013/015/PRG/SGG du 15 Janvier 2013, Portant Règlement Général de la Gestion Budgétaire et de la Comptabilité Publique ; Vu le Décret D/2021/008/PRG/CNRD/SGG du 06 Octobre 2021, Portant Nomination du Premier Ministre, Chef du Gouvernement ; Vu le Décret D/2021/011/PRG/CNRD/SGG du 08 Octobre 2021, Portant Structure du Gouvernement ; Vu le Décret D/2021/053/PRG/CNRD/SGG du 29 Octobre 2021, portant Nomination du Ministre de l'Economie, des Finances et du Plan ; Vu le Décret D/2021/070/PRG/CNRD/SGG du 04 Novembre 2021, Portant Nomination du Ministre de la Culture, du Tourisme et de l'Artisanat ; Vu le Décret D/2022/041/PRG/CNRD/SGG du 20 Janvier 2022, Portant Attributions et Organisation du Ministère de la Culture, du Tourisme et de l'Artisanat ; Vu le Décret D/2022/0128/PRG/CNRD/SGG du 1er Mars 2022, portant Attributions et Organisation du Ministère de l'Economie, des Finances et du Plan ;
+DECRETE:
+- Veiller à la discipline dans le domaine du spectacle. CHAPITRE III: ORGANISATION ET FONCTIONNEMENT

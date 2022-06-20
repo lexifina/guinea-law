@@ -1,0 +1,5 @@
+# Visas
+
+DECRET D/2022/301/PRG/CNRD/SGG DU 20 JUIN 2022, PORTANT STATUTS DU CENTRE DE LECTURES PUBLIQUES ET D'ANIMATION CULTURELLE « CELPAC ».
+LE PRESIDENT DE LA REPUBLIQUE ;
+Vu la Charte de la Transition ; Vu la Loi L/2012/CNT du 06 Août 2012, Portant Loi Organique Relative aux Lois des Finances; Vu la Loi L/2017/056/AN Modifiant Certaines Dispositions de la Loi L/2016/075/AN du 30 Décembre 2016, Portant Gouvernance Financière des Sociétés et Etablissements Publics en République de Guinée ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, Portant Organisation Générale de l'Administration Publique ; Vu le Communiqué N°001/2021/ du 05 Septembre 2021, portant Prise Effective du pouvoir par les Forces de Défense et de Sécurité ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, Portant Prorogation des Lois Nationales, des Conventions Traités et Accords Internationaux ; Vu le Décret D/2013/015/PRG/CNRD/SGG du 15 Janvier 2013, Portant Règlement Général de la Gestion Budgétaire et de la Comptabilité Publique ; Vu le Décret D/2021/008/PRG/CNRD/SGG du 06 Octobre

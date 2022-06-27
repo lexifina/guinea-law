@@ -1,0 +1,7 @@
+# Visas
+
+DECRET D/2022/323/PRG/CNRD/SGG DU 27 JUIN 2022, PORTANT ORGANISATION, ATTRIBUTIONS ET FONCTIONNEMENT DES REGIONS DE GENDARMERIE.
+LE PRESIDENT DE LA TRANSITION,
+Vu la charte de la transition ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu la Loi L/2019/0041/AN du 04 Septembre 2019, portant Statut General des Millitaires ; Vu la Loi L/2019/0031/AN du 25 Juin 2019, Relative à l'Organisation Générale et au Fonctionnement des Forces de Défense en République de Guinée ; Vu le Communiqué N°001/2021/PRG/CNRD/SGG du 05 Septembre 2021, portant Prise Effective du pouvoir par les Forces de Défense et de Sécurité ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant Prorogation des Lois Nationales, des Conventions, des Traités et Accords Internationaux en Vigueur; Vu le Décret D/2021/008/PRG/CNRD/SGG portant Nomination d'un Premier Ministre, Chef de Gouvernement ; Vu le Décret D/2021/08/PRG/CNRD/SGG portant Nomination des Membres du Gouvernement ; Vu le Décret D/2021/0035/PRG/CNRD/SGG portant Nomination du Ministre Délégué à la Présidence chargé de la Défense Nationale ; Vu le Décret D/2021/0023/PRG/CNRD/SGG portant Nomination du Haut Commandant de la Gendarmerie Nationale et Directeur de la Justice Militaire ; Vu le Décret D/2021/137/PRG/CNRD/SGG du 24 Novembre 2021, portant Organisation Générale, Missions, Attributions et Fonctionnement du Haut Commandement de la Gendarmerie Nationale et Direction de la Justice Militaire;
+DECRETE:
+CHAPITRE PREMIER : ORGANISATION

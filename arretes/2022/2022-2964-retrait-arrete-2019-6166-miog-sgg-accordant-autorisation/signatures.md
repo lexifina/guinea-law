@@ -1,0 +1,7 @@
+# Signatures
+
+Conakry, le 25 Octobre 2022
+Moussa MAGASSOUBA
+JO Octobre 2022
+JOURNAL OFFICIEL DE LA REPUBLIQUE
+1047

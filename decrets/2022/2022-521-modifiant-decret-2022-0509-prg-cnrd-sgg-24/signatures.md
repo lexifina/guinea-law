@@ -1,0 +1,6 @@
+# Signatures
+
+Conakry, le 31 Octobre 2022
+Colonel Mamadi DOUMBOUYA
+ARRETES
+MINISTERE DE LA SECURITE ET DE LA PROTECTION CIVILE

@@ -1,0 +1,4 @@
+# Signatures
+
+Conakry, le 30 Décembre 2022 Mme Safiatou DIALLO
+MINISTERE DE L’INFORMATION ET DE LA COMMUNICATION

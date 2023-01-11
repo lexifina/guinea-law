@@ -1,0 +1,6 @@
+# Signatures
+
+Conakry, le 11 Janvier 2023
+Guillaume HAWING
+MINISTERE DE L'INFORMATION fT DE LA
+COMMUNICATION

@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 13 Janvier 2023
+Charlotte DAFFE
+MINISTERE DU TRAVAIL ET DE LA FONCTION PUBLIQUE

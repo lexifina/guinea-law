@@ -1,0 +1,14 @@
+# Visas
+
+DECRET D/2023/020/PRG/CNRD/SGG DU 19 JANVIER 2023, PORTANT ATTRIBUTIONS, ORGANISATION ET FONCTIONNEMENT DE L'AUTORITE ORGANISATRICE DES TRANSPORTS URBAINS DE CONAKRY.
+LE PRESIDENT DE LA TRANSITION ,
+Vu la Charte de la Transition ; Vu la Loi organique L0/2012/012/CNT du 06 Août 2012, relative aux Lois de Finances; Vu la Loi U2017/056/AN du 08 Décembre 2017, modifiant Certaines Dispositions de la Loi U2016/075/AN du 30 Décembre 2016, portant Gouvernance Financière des Sociétés et Etablissements Publics; Vu la Loi U2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique; Vu la Loi U2019/0027/AN du 07 Juin 2019, portant Statut Général des Agents de l'Etat; Vu !'Ordonnance O/2021/001/PRG/CNRD/SGG du 16 Septembre 2021, portant Prorogation des Lois Nationales, des Conventions, Traités et Accords lnte~tionaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2019/320/PRG/SGG du 05 Décembre 2019, portant Adoption du Plan de Déplacement Urbain (PDU); Vu le Décret D/2019/321/PRG/SGG du 05 Décembre 2019, portantAdoption du Plan National de Sécurité Routière (PNSR); Vu le Décret D/2022/387/PRG/CNRD/SGG du 20 Août 2022, portant Nomination d'un Premier Ministre, Chef du Gouvernement; Vu le Décret D/2022/548/PRG/CNRD/SGG du 18 Novembre 2022, portant Structure du Gouvernement; Vu le Décret D/2022/549/PRG/CNRD/SGG du 18 Novembre 2022, portant Nomination des Membres du Gouvernement; Vu le Décret D/2022/0576/PRG/CNRD/SGG du 11 Décembre 2022, portant Attributions et Organisation du Ministère des Transports; Vu le Communiqué N° 01 du Comité National du Rassemblement pour le Développement (CNRD) du 05 Septembre 2021, portant Prise effective du Pouvoir par les Forces de Défense et de Sécurité;
+DECRETE: CHAPITRE 1: DISPOSITIONS GENERALES Article 1er: L'Autorité Organisatrice des Transports Urbains de Conakry, en abrégé AOTUC, est un établissement public administratif doté de la personnalité juridique et jouissant de l'autonomie financière et de gestion. Article 2: L'Autorité Organisatrice des Transports Urbains de Conakry est placée sous la tutelle technique du Ministère des Transports et sous la tutelle financière du Ministère en charge
+des Finances. Article 3 : L'Autorité Organisatrice des Transports Urbains de Conakry est de niveau hiérarchique équivalent à celui d'une Direction de l'Administration centrale. Article 4 : Le siège de l'Autorité Organisatrice des Transports Urbains de Conakry est fixé à Conakry. Il peut être transféré en tout autre lieu du territoire national sur décision du Conseil d'Administration après avis de la tutelle technique.
+JO Janvier 2023
+JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE
+46
+Des démembrements pourront être établis partout sur le
+territoire national sur décision du Conseil d'Administration
+après avis favorable de la tutelle technique.
+CHAPITRE Il: ATTRIBUTIONS

@@ -1,0 +1,7 @@
+# Visas
+
+DECRET D/2023/028/PRG/CNRD/SGG DU 23 JANVIER 2023, PORTANT ANNULATION DU DECRET D/93/030/PRG/ SGG DU 18 FEVRIER 1993, TRANSFERANT UN TERRAIN URBAIN A USAGE D’HABITATION.
+LE PRESIDENT DE LA TRANSITION,
+Vu la Charte de la Transition ; Vu la Loi L/2015/020/AN du 13 Août 2015, portant Code de la Construction et de l’Habitation en République de Guinée ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l’Administration Publique ; Vu l’Ordonnance O/2021/001/PRG/CNRD/SGG du 16 Septembre 2021, portant prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021; Vu le Décret D/93/030/PRG/SGG du 18 Février 1993, portant transfert d’intérêt d’un terrain urbain à usage d’habitation ; Vu le Décret D/2022/060/PRG/CNRD/SGG du 26 Janvier 2022, portant Attributions et Organisation du Ministère de l’Urbanisme, de l’Habitat et de l’Aménagement du Territoire ; Vu le Décret D/2022/387/PRG/CNRD/SGG du 20 Août 2022, portant nomination du Premier Ministre, Chef du Gouvernement ; Vu le Décret D/2022/548/PRG/CNRD/SGG du 18 Novembre
+2022 modifiant la structure du Gouvernement ; Vu le Décret D/2022/549/PRG/CNRD/SGG du 18 Novembre 2022 portant nomination des Membres du Gouvernement ; Vu le Communiqué N° 01/2021/PRG/CNRD du 05 Septembre 2021 portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité ;
+DECRETE :

@@ -1,0 +1,10 @@
+# Visas
+
+DECRET D/2023/026/PRG/CNRD/SGG DU 23 JANVIER 2023, PORTANT MISE EN APPEL D’OFFRE COMPETITIF ET TRANSPARANT POUR LA CONSTRUCTION D’UNE RAFFINERIE D’OR EN REPUBLIQUE DE GUINEE.
+LE PRESIDENT DE LA TRANSITION,
+Vu la Charte de la Transition ; Vu la Loi L/2011/003/CNT du 31 Mai 2011, portant Loi des Finances pour l’année 2011 ; Vu la Loi L/2011/006/CNT du 09 Septembre 2011, portant Code Minier de la République de Guinée telle que modifiée par la Loi L/2013/053/CNT du 08 Avril 2013, portant modification de certaines dispositions du Code Minier ;
+JO Mars 2023
+JOURNAL OFFICIEL DE LA REPUBLIQUE
+253
+Vu l’Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021; Vu le Décret D/2020/113/PRG/SGG du 16 Juin 2020, portant Mise en place d’une Procédure d’Exportation de l’or issu de l’exploitation industrielle et Semi- industrielle ; Vu le Décret D/2022/068/PRG/CNRD/SGG du 28 Janvier 2022, portant Attributions et Organisation du Ministère des Mines et de la Géologie ; Vu le Décret D/2022/387/PRG/CNRD/SGG du 20 Août 2022, portant nomination du Premier Ministre, Chef du Gouvernement de la Transition ; Vu le Décret D/2022/548/PRG/CNRD/SGG du 18 Novembre 2022, modifiant la Structure du Gouvernement de la Transition; Vu le Décret D/2022/549/PRG/CNRD/SGG du 18 Novembre 2022, portant nomination des membres du Gouvernement de Transition ; Vu le Communiqué n° 01 du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité ; Vu le nombre de permis et concessions miniers et le volume de leurs réserves et ressources ;
+DECRETE: Article 1: Code Minier et des Articles 10,11 et 12 du Décret D/2020/113/PRG/SGG du 16 Juin 2020, portant Mise en place d’une Procédure d’Exportation de l’or issu de l’exploitation industrielle et Semi-industrielle, il est procédé au lancement d’un Appel d’Offre compétitif et transparent pour la construction d’une Raffinerie d’or répondant aux standards internationaux en République de Guinée.

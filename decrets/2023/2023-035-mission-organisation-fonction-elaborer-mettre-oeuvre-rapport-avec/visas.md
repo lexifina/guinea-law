@@ -1,0 +1,8 @@
+# Visas
+
+DECRET D/2023/035/PRG/CNRD/SGG DU 25 JANVIER 2023, PORTANT MISSION, ORGANISATION ET FONCTION-
+- Elaborer et de mettre en oeuvre, en rapport avec les services compétents, la stratégie nationale de gestion des frontières ; - Préparer, en rapport avec les services compétents, les négociations nécessaires avec les pays frontaliers et organismes partenaires, entrant dans le cadre de la mise en oeuvre de la politique de gestion des frontières ; - Initier et de coordonner les activités de délimitation, de démarcation et de matérialisation des frontières ; - Mobiliser les ressources humaines, matérielles et financières en vue de la réalisation des infrastructures de coordination et de contrôle le long des frontières ; - Initier et coordonner la réalisation des infrastructures frontalières ; - Initier et de mettre en place des mécanismes et programmes susceptibles de promouvoir la coopération transfrontalière et
+JO Mars 2023
+JOURNAL OFFICIEL DE LA REPUBLIQUE
+267
+le développement économique et harmonieux des zones frontalières ; - Promouvoir la mise en oeuvre des politiques spécifiques de développement des zones frontalières ; - Assurer les relations de coopération technique dans le domaine des frontières avec les organisations sous régionales, régionales et internationales ainsi que les partenaires techniques et financiers ; - Participer à la prévention et au règlement des différends et litiges de nature transfrontalière ; - Procéder à toutes études nécessaires et faire au gouvernement, toutes propositions utiles à la mise en oeuvre de la stratégie nationale de gestion des frontières ; - Coordonner les actions des structures étatiques oeuvrant dans le renforcement de la politique de gestion des zones et populations frontalières.

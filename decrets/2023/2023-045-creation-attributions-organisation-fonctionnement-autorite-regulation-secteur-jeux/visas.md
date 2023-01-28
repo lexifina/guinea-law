@@ -1,0 +1,8 @@
+# Visas
+
+DECRET D/2023/045/PRG/CNRD/SGG DU 28 JANVIER 2023, PORTANT CREATION, ATTRIBUTIONS, ORGANISATION ET FONCTIONNEMENT DE L’AUTORITE DE REGULATION DU SECTEUR DES JEUX ET PRATIQUES ASSIMILEES (ARSJPA).
+LE PRESIDENT DE LA TRANSITION,
+Vu la Charte de la Transition ;
+Vu la Loi L/2012/012/CNT du 06 Août 2012, portant Loi Organique relative aux Lois de Finances; Vu la Loi L/2017/056/AN du 08 Décembre 2017, modifiant certaines dispositions de la Loi L/2016/075/AN du 30 Décembre 2016, portant Gouvernance Financière des Sociétés et Etablissements publics ; Vu la Loi L/2018/025/AN du 3 Juillet 2018, portant Organisation Générale de l’Administration Publique ; Vu la Loi L/2019/0027/AN du 07 Juin 2019, portant Statut Général des Agents de l’Etat ; Vu l’Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant prorogation des Lois Nationales, des Conventions, Traités et Accords internationaux en vigueur à la date du 05 Septembre 2021; Vu le Décret D/2018/239/PRG/SGG du 28 Septembre 2018, fixant les conditions d’application de la Loi L/2017/056/AN du 08 Décembre 2017, modifiant certaines dispositions de la Loi L/2016/075/AN du 30 Décembre 2016, portant Gouvernance Financière des Sociétés et Etablissements Publics ; Vu le Décret D/2021/0059/PRG/CNRD/SGG du 02 Novembre 2021, portant Attributions, Organisation et Fonctionnement de la Présidence de la République ; Vu le Communiqué N° 01 du Comité National du Rassemblement pour le Développement (CNRD) du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité ;
+DECRETE :
+CHAPITRE I : DISPOSITIONS GENERALES

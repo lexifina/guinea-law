@@ -1,0 +1,10 @@
+# Texte intégral
+
+ARRETE A/2023/317/MUHAT/CAB/SGG DU 09 FEVRIER 2023, PORTANT RESILIATION D'UN BAIL A CONSTRUCTION.
+LE MINISTRE,
+Vu la Charte de la Transition; Vu la Loi/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu !'Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant Prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2022/060/PRG/CNRD/SGG du 26 Janvier 2022, portant Attributions et Organisation du Ministère de l'Urbanisme, de l'Habitat et de l'Aménagement du Territoire; Vu le Décret D/2022/387/PRG/CNRD/SGG du 20 Août 2022, portant Nomination d'un Premier Ministre, Chef du Gouvernement; Vu le Décret D/2022/548/PRG/CNRD/SGG du 18 Novembre 2022, portant Structure du Gouvernement; Vu le Décret O/2022/549/PRG/CNRD/SGG du 18 Novembre 2022, portant Nomination des Membres du Gouvernement; Vu le Communiqué N°01 du Comité National du Rassemblement pour le Développement (CNRD) du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité; Vu le bail à construction du 20 Septembre 2018, passé entre l'Etat guinéen et la Société SATGURU TRAVEL et TOURS SERVICE SARL; Vu les pièces du dossier.
+ARRETE: Artlcle 1"': Est et demeure résiiié pour cause de non-respect des clauses contractuelles (notamment le défaut de mise en valeur du terrain objet du bail), le bail à construction du 20 Septembre 2018 passé entre l'Etat Guinéen et la Société SATGURU TRAVEL et TOURS SERVICE SARL, portant sur le terrain formant la parcelle située au nord-ouest du village de Sorro, Commune de Kassa, d'une superficie de 7ha 1821 03ca. Article 2: le dit terrain fait ainsi retour dans le portefeuille de l'Etat Guinéen. Articie 3: Le présent Arrêté qui abroye toutes dispositions antérieures prend effet à compter de sa date de signature, sera enregistré et publié au Journal Officiel de la République .
+Crmakry. le 09 Février 2023
+' \ "I. :l.
+JO Février 2023
+MINISTERE DE L'ENERGIE, DE l 'H'tORAULIQUE ET DES HYDROCARBURES

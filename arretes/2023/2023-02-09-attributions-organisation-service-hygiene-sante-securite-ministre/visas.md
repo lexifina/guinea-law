@@ -1,0 +1,11 @@
+# Visas
+
+ARRETE A/202313161MCIPME/CAB/SGG DU 09 FEVRIER 2023, PORTANT ATTRIBUTIONS ET ORGANISATION DU SERVICE HYGIENE, SANTE ET SECURITE.
+LA MINISTRE,
+Vu la Charte de la Transition; Vu la Loi U2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu !'Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant Prorogation des Lois Nationales, Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2022/026/PRG/CNRD/SGG du 13 Janvier 2022, portant Attributions et Organisation du Ministère du Commerce, de l'industrie et des Petites et Moyennes Entreprises; Vu le Décret D/2022/387/PRG/CNRD/SGG du 20 AoOt 2022, portant Nomination du Premier Ministre, Chef du Gouvernement; Vu le Décret D/2022/548/PRG/CNRD/SGG du 18 Novembre 2022, modifiant la Structure du Gouvernement ; Vu le Déaet D/2022/549/PRG/CNRD/SGG du 18 Novembre 2022, portant Nomination des Membres du Gouvernement; Vu le communiqué N° 01 du 5 Septembre 2021, portant Prise Effective du Powoîr par les Forces de Défense et de Sécurité;
+~ETE: 1 CHAPITRE 1: DISPOSITIONS GENERALES Article 1"': Le Service Hygiène, Santé et Sécurité en abrégé« HSS •• est un Service d'appui du Ministère du Commerce, de l'industrie et des PME. Article 2: Sous l'autorité du Ministre du Commerce. de l'industrie et des PME, le Service Hygiène, Santé et Sécurité, de niveau hiérarchique équivalent è celui d'une Division de l'Administration Centrale a pour mission, de faire observer les
+règles d'hygiène, de santé, et de sécurité au sein du Ministère.
+JO Février 2023
+JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE
+123
+Ace titre, Il est particulièrement chargé: - De définir et de mettre en oeuvre les stratégies de prévention relative à l'Hygiène. fa Santé et la Sécurité au travail; - De contrôler l'utilisation des équipements de protection individuelle ; - De s'assurer des normes hygiéniques, sanitaires et sécuritaires au travail; - De participer aux rencontres Nationales, sous Régionales, Régionales et Internationales, traitant des questions relatives aux règles d'hygiène, de santé et de sécurité au travail ; - D'exécuter toutes autres tâches à lui confiées par la hiérarchie dans le cadre du service.

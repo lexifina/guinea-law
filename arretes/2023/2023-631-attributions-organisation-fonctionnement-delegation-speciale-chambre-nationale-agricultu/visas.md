@@ -1,0 +1,8 @@
+# Visas
+
+ARRETE A/2023/631/MAE/CAB/SGG DU 23 FEVRIER 2023, PORTANT ATTRIBUTIONS, ORGANISATION ET FONCTIONNEMENT DE LA DÉLÉGATION SPÉCIALE DE LA CHAMBRE NATIONALE D'AGRICULTURE DE GUINÉE.
+LE MINISTRE,
+Vu la Charte de la Transition; Vu la Loi U2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu !'Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant Prorogation des Lois Nationales,
+Conventions, Traités et Accords Internationaux en vigueur à
+la date du 05 Septembre 2021 ; Vu le Décret D/2022/204/PRG/SGG du 20 Avril 2022, portant Attributions et Organisation du Ministère de !'Agriculture et de !'Elevage; Vu le Décret 0/2022/387/PRG/CNRO/SGG du 20 Août 2022, portant Nomination du Premier Ministre, Chef du Gouvernement de la Transition ; Vu le Décret D/2022/548/PRG/CNRD/SGG du 18 Novembre 2022, modifiant la Structure du Gouvernement ; Vu le Décret D/2022/549/PRG/CNRD/SGG du 18 Novembre 2022, portant Nomination des Membres du Gouvernement; Vu le Décret D/2022/585/PRG/CNRD/SGG du 15 Décembre 2022, portant Statuts de la Chambre Nationale d'Agriculture de Guinée; Vu le Décret D/2022/586/PRG/CNRD/SGG du 15 Décembre 2022, portant Dissolution de l'Assemblée Consulaire et du Bureau Consulaire National de la Chambre Nationale d'Agriculture de Guinée et mise en place d'une Délégation Spéciale; Vu l'Arrêté A/2022/3847/MAE/CAB/SGG du 29 décembre 2022, portant Nomination des membres de la Délégation Spéciale de la Chambre Nationale d'Agriculture de Guinée. Vu le communiqué N° 01 du 5 Septembre 2021 , portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité,
+ARRETE: TITRE 1: DISPOSITIONS GENERALES CHAPITRE 1 : OBJET ET CHAMP D'APPLICATION

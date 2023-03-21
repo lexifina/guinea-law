@@ -1,0 +1,6 @@
+# Visas
+
+ARRETE A/2023/1028/MEPUA/MESRSI/METFP DU 21 MARS 2023, PORTANT MISE EN PLACE DU COMITE DE PILOTAGE DU CADRE D’ORIENTATION CURRICULAIRE (COC).
+LE MINISTRE,
+Vu la Charte de la Transition; Vu la Loi L/2019/0027/AN du 07 Juin 2019, portant Statut Général des Agents de l’Etat , Vu L’Ordonnance 0/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant Prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2022/058/PRG/CNRD/SGG du 25 Janvier 2022, portant Attributions et Organisation du Ministère de l’Enseignement Pré-Universitaire et de l’Alphabétisation ; Vu le Décret D/2022/387/PRG/CNRD/SGG du 20 Août 2022, portant Nomination du Premier Ministre, Chef du Gouvernement de Transition ; Vu le Décret D/2022/548/PRG/CNRD/SGG du 18 Novembre 2022, modifiant la Structure du Gouvernement de transition; Vu le Décret D/2022/549/PRG/CNRD/SGG du 18 Novembre 2022, portant nomination des Membres du Gouvernement de transition ; Vu le Communiqué N°01 du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité ; Vu les nécessités de service:
+ARRETE: Article 1er : il est crée, sous la tutelle technique de l’Institut de Recherche et d’Action Pédagogique, un Comité de Pilotage chargé de la mise en oeuvre du Cadre d’Orientation Curriculaire (COC).

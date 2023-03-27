@@ -1,0 +1,5 @@
+# Visas
+
+ARRETE CONJOINT AC/2023/1137/MPEM/MCIPME/CAB/ SGG DU 27 MARS 2023, PORTANT INTERDICTION TEMPORAIRE D’EXPORTATION DE CERTAINS PRODUITS HALIEUTIQUES.
+LES MINISTRES,
+Vu la Charte de la Transition ; Vu la Loi L/2015/026/AN du 14 Septembre 2015, portant Code de la Pêche Maritime ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l’Administration Publique ; Vu l’Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant prorogation des Lois Nationales, Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2022/0024/PRG/CNRD/SGG du 12 Janvier 2022, portant Attributions et Organisation du Ministère de la Pêche et de l’Economie Maritime ; Vu le Décret D/2022/0026/PRG/CNRD/SGG du 13 Janvier 2022, portant Attributions et Organisation du Ministère du Commerce, de l’Industrie et des Petites et Moyennes Entreprises; Vu le Décret D/2022/387/PRG/CNRD/SGG du 20 Août 2022, portant Nomination du Premier Ministre, Chef du Gouvernement de Transition ; Vu le Décret D/2022/548/PRG/CNRD/SGG du 18 Novembre

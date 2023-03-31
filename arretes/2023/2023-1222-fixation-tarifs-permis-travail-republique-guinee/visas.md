@@ -1,0 +1,10 @@
+# Visas
+
+ARRETE CONJOINT AC/2023/1222/METFPE/MEF/CAB/ SGG DU 31 MARS 2023, PORTANT FIXATION DES TARIFS DU PERMIS DE TRAVAIL EN REPUBLIQUE DE GUINEE.
+LES MINISTRES,
+Vu la Charte de la Transition ; Vu la Loi L/2012/012/CNT du 06 Aout 2012, portant Loi Organique relative aux Lois de finances ; Vu la Loi L/2014/072/CNT du 10 Janvier 2014, portant Code du Travail de la République de Guinée ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l’Administration Publique ; Vu l’Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant prorogation des Lois Nationales, Conven-
+JO Mars 2023
+JOURNAL OFFICIEL DE LA REPUBLIQUE
+378
+tions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2013/015/PRG/SGG du 15 Janvier 2013, portant Règlement Général sur la Gestion budgétaire et la comptabilité publique ; Vu le Décret D/2014/011/PRG/SGG du 10 Janvier 2014, portant Promulgation de la Loi L/2014/072/CNT du 10 Janvier 2014, portant Code du Travail de la République de Guinée ; Vu le Décret D/2022/387/PRG/CNRD/SGG du 20 Août 2022, portant nomination du Premier Ministre, Chef du Gouvernement de Transition ; Vu le Décret D/2022/548/PRG/CNRD/SGG du 18 Novembre 2022, modifiant la Structure du Gouvernement de la Transition; Vu le Décret D/2022/549/PRG/CNRD/SGG du 18 Novembre 2022, portant nomination des Membres du Gouvernement de la Transition ; Vu le Décret D/2022/578/PRG/CNRD/SGG du 12 Décembre 2022, portant Attributions et Organisation du Ministère de l’Economie et des Finances ; Vu le Décret D/2022/583/PRG/CNRD/SGG du 14 Décembre 2022, portant Attributions et Organisation du Ministère de l’Enseignement Technique, de la Formation Professionnelle et de l’Emploi ; Vu le Communiqué n°01 du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité ; Vu l’article 22.1 de la Convention BOT de digitalisation des permis de travail des étrangers en République de Guinée du 10 Novembre 2022.
+ARRETENT:

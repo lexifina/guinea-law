@@ -1,0 +1,6 @@
+# Visas
+
+DECRET D/2023/0093/PRG/CNRD/SGG DU 05 AVRIL 2023, PORTANT ATTRIBUTIONS, COMPOSITION ET FONCTIONNEMENT DU COMITE NATIONAL DE COORDINATION DE LA LUTTE CONTRE LE BLANCHIMENT DE CAPITAUX ET LE FINANCEMENT OU TERRORISME.
+LE PRESIDENT DE LA TRANSITION,
+Vu la Charte de la Transition ; Vu la Loi U2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu la Loi/2021/024/AN du 17 Août 2021, relative à la lutte contre le blanchiment de Capitaux et le Financement du Terrorisme en République de Guinée ; Vu !'Ordonnance O/2021/001/PRG/CNRD/SGG du 16 Septembre 2021, portant prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2022/387/PRG/CNRD/SGG du 20 Août 2022, portant Nomination du Premier Ministre, Chef du Gouvernement ; Vu le Décret D/2022/548/PRG/CNRO/SGG du 18 Novembre 2022, portant Structure du Gouvernement ; Vu le Décret D/2022/0549/PRG/SGG du 18 Novembre 2022, portant Nomination des Membres du Gouvernement ; Vu le Décret D/2022/0578/PRG/CNRD/SGG du 12 Décembre 2022, portant Attributions et Organisation du Ministère de l'Economie et des Finances ; Vu le Communiqué N°01 du 05 Septembre 2021, portant prise Effective du Pouvoir par les Forces de Défense et de Sécurité ;
+DECRETE:

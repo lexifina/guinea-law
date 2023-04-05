@@ -1,0 +1,7 @@
+# Visas
+
+DECRET D/2023/0096/PRG/CNRD/SGG DU 05 AVRIL 2023, PORTANT ATTRIBUTIONS, MECANISMES DE GOUVERNANCE ET COMPOSITION DE LA COMMISSION NATIONALE CONSULTATIVE DU GEL ADMINISTRATIF ET DES MECANISMES ET MODALITES D'APPLICATION DES RESOLUTIONS DU CONSEIL DE SECURITE EN APPLICATION DE L'ARTICLE 20 LA LOI RELATIVE A LA LUTTE CONTRE LE BLANCHIMENT DE CAPITAUX ET LE FINANCEMENT DU TERRORISME.
+LE PRESIDENT DE LA TRANSITION,
+Vu la Charte de la Transition ; Vu les Lois L/2007/010/AN/du 24 Octobre 2007 et U2014/010/ AN du 31 Mai 2014 telles que modifiées par la Loi/2021/024/ AN du 1"' Août 2021, portant Lutte contre le blanchiment de Capitaux et le Financement du Terrorisme ; Vu la Loi U2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 16 Septembre 2021, portant prorogation des Lois Nationales, Conventions, Traités et Accords internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2022/387/PRG/CNRD/SGG du 20 Août 2022, portant Nomination du Premier Ministre, Chef du Gouvernement; Vu le Décret D/2022/548/PRG/SGG du 18 Novembre 2022, portant Structure du Gouvernement ; Vu le Décret D/2022/549/PRG/SGG du 18 Novembre 2022, portant Nomination des Membres du Gouvernement , Vu le Décret D/2Ô21/0145/PRG/CNRD du 25 Novembre 2021 . portant Nomination du Gouverneur de la Banque Centrale de la République de Guinée (BCRG) ;
+DECRETE:
+CHAPITRE 1: LA DESIGNATION DE L'AUTORITE COMPETENTE

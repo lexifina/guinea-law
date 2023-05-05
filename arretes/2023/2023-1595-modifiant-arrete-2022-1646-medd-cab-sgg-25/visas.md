@@ -1,0 +1,8 @@
+# Visas
+
+ARRETE A/2023/1595/MEDD/CAB/SGG DU 05 MAI 2023 MODIFIANT L'ARRETE A/2022/1646/MEDD/CAB/SGG DU 25 JUILLET 2022, PORTANT PROCEDURE ADMINISTRATIVE D'EVALUATIONS ENVIRONNEMENTALES.
+LA MINISTRE,
+Vu la charte de la Transition; Vu la Loi Ordinaire L/2017/060/AN du 12 Décembre 2017, portant Code Forestier de la République de Guinée ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu la Loi L/2018/049/AN du 20 Juin 2018, portant Code de Protection de la Faune Sauvage et de Réglementation de la Chasse; Vu la Loi Ordinaire L/2019/0034/AN du 04 Juillet 2019, portant Code de l'Environnement de la République de Guinée ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 17 Septembre 2021, portant Prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur en date du 05 Septembre 2021 ; Vu le Décret D/2022/042/PRG/CNRD/SGG du 20 Janvier 2022, portant Attributions et Organisation du Ministère de l'Environnement et du Développement Durable ; Vu le Décret D/2022/387/PRG/CNRD/SGG du 20 Août 2022, portant Nomination du Premier Ministre, Chef du Gouvernement de Transition ; Vu le Décret D/2022/548/PRG/CNRD/SGG du 18 Novembre 2022, modifiant la Structure du Gouvernement de Transition ; Vu le Décret D/2022/549/PRG/CNRD/SGG du 18 Novembre 2022, portant Nomination des Membres du Gouvernement de Transition ; Vu le Communiqué N°001 du 05 Septembre 2021 du CNRD, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité ;
+ARRETE:
+TITRE I : DES DISPOSITIONS GENERALES
+Chapitre 1 : Objet et champ d'application

@@ -1,0 +1,7 @@
+# Signatures
+
+Conakry, le 11 Mai 2023
+Dr. Bernard GOUMOU
+JO Mai 2023
+JOURNAL OFFICIEL DE LA REPUBLIQUE
+525

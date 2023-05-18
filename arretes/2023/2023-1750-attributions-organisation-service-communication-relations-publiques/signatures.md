@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 29 Mai 2023
+Abdourahmane Sikhé CAMARA
+MINISTERE DU TRAVAIL ET DE LA FONCTION PUBLIQUE

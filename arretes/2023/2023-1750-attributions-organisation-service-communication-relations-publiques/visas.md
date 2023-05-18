@@ -1,0 +1,5 @@
+# Visas
+
+ARRETE A/2023/1750/PM/CAB/SGG DU 18 MAI 2023, PORTANT ATTRIBUTIONS ET ORGANISATION DU SERVICE COMMUNICATION ET RELATIONS PUBLIQUES.
+LE PREMIER MINISTRE,
+Vu la Charte de la Transition ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ;

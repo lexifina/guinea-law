@@ -1,0 +1,18 @@
+# Signatures
+
+Conakry le 19 Juin 2023
+Aminata KABA
+2 Bamba KAMISSOKO 03 Saran Mady CON DE 04 Bintou DIALLO 05 Fatoumata CAMARA 06 Mariamagbè KOUYATE 07 Mory KOUROUMA
+Suivi Evalua- 3 000 000
+tion
+Chargé des Fi- 3 000 000
+nances
+Chargé de la 2 000 000
+planification
+Informaticienne 2 000 000
+Chargée de 2 000 000
+suivi-évaluation
+Comptable
+2 000 000
+36 000 000 36 000 000 24 000 000 24 000 000 24 000 000 24 000 000
+MINISTERE DE LA PROMOTION FEMININE , DE L'ENFANCE ET DES PERSONNES VULNERABLES; MINISTERE DE L'ECONOMIE ET DES FINANCES.

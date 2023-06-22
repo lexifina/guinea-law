@@ -1,0 +1,7 @@
+# Signatures
+
+Conakry le 22 Juin 2023
+Colonel Mamadi DOUMBOUYA
+JO Juin 2023
+JOURNAL OFFICIEL DE LA REPUBLIQUE
+643

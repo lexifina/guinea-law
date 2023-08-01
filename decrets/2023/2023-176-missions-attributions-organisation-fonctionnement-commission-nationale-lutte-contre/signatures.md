@@ -1,0 +1,7 @@
+# Signatures
+
+Conakry, le 1er Août 2023
+Colonel Mamadi DOUMBOUYA
+JO Octobre 2023
+JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE
+956

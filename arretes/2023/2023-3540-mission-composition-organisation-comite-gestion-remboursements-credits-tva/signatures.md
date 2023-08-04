@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 04 Août 2023
+Dr Lanciné CONDE
+MINISTERE DU COMMERCE, DE L’INDUSTRIE ET DE PME

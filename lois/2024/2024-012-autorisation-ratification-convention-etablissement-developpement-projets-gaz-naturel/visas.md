@@ -1,0 +1,6 @@
+# Visas
+
+LOI L/2024/012/CNT DU 25 AVRIL 2024, PORTANT AUTORISATION DE RATIFICATION DE LA CONVENTION D’ETABLISSEMENT RELATIVE AU DEVELOPPEMENT DE PROJETS DE GAZ NATUREL LIQUEFIE (GNL) ET D’UNITES DE PRODUCTION D’ENERGIE ELECTRIQUE D’UNE CAPACITE GLOBALE DE 1800 MW, ENTRE LA REPUBLIQUE DE GUINEE, WEST AFRICA GROUP LNG INC ET HELIOS ENERGY INFRASTRUCTURE SCS.
+LE CONSEIL NATIONAL DE LA TRANSITION,
+Vu la Charte de la Transition, en son article 57 ; Vu la Loi Organique L/2022/001/CNT, portant Règlement Intérieur du Conseil National de la Transition de la République de Guinée, en son article 56 ; Après en avoir examiné et délibéré en sa séance plénière du 25 Avril 2024 ;
+Adopte la Loi dont la teneur suit :

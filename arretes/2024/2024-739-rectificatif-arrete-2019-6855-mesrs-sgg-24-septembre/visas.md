@@ -1,0 +1,5 @@
+# Visas
+
+ARRETE A/2024/739/MESRSI/CAB/SGG DU 28 MAI 2024, PORTANT RECTIFICATIF DE L'ARRETE A/2019/6855/MESRS/SGG DU 24 SEPTEMBRE 2019, PORTANT REGLEMENTATION DES ETUDES DE MASTER EN REPUBLIQUE DE GUINEE.
+LE MINISTRE, Vu la Charte de la Transition : Vu la Loi L/2019/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Adminisation Publique ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 16 Septembre 2021, portant Prorogation des Lois Nationales, Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021; Vu le Décret D/2022/023/PRG/CNRD/SGG du 03 Février 2022, portant Attributions et Organisation du Ministère de l'Enseignement Supérieur, de la Recherche Scientifique et de l'Innovation (MESRSI); Vu le Décret D/2024/044/PRG/CNRD/SGG du 27 Février 2024, portant Nomination du Premier Ministre Chef du Gouvernement; Vu le Décret D/2024/051/PRG/CNRD/SGG du 05 Mars 2024, portant Structure du Gouvernement ; Vu le Décret D/2024/054/PRG/CNRD/SGG du 13 Mars 2024, portant Nomination des Membres du Gouvernement ; Vu le Communiqué N°01 du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité;
+ARRETE:

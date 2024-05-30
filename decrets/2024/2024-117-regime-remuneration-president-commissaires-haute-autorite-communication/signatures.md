@@ -1,0 +1,4 @@
+# Signatures
+
+Conakry, le 06 Mai 2024 Aboubacar CAMARA
+MINISTERE DE LA CULTURE, DU TOURISME ET DE L'ARTISANAT

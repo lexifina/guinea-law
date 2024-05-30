@@ -1,0 +1,11 @@
+# Visas
+
+DECRET D/2024/117/PRG/CNRD/SGG DU 30 MAI 2024, FIXANT LE REGIME DE REMUNERATION DU PRESIDENT ET DES COMMISSAIRES DE LA HAUTE AUTORITE DE LA COMMUNICATION.
+LE PRESIDENT DE LA REPUBLIQUE, Vu la Charte de la Transition ; Vu la Loi L/2012/012/CNT du 06 Août 2012, portant Loi Organique Relative aux Lois de Finances ; Vu la Loi Organique L/2020/010/AN du 03 Juillet 2020, portant Attributions, Composition, Organisation et Fonctionnement de la Haute Autorité de la Communication ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 16 Septembre 2021, portant Prorogation des Lois Natio-
+LE MINISTRE, Vu la Charte de la Transition Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu la Loi L/2019/027/AN du 07 Juin 2019, portant Statut Général des Agents de l'État; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 16 Septembre 2021, portant Prorogation des Lois Nationales, Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2022/036/PRG/CNRD/SGG du 19 Janvier 2022, portant Attributions, Organisation du Ministère de l'Energie, de l'Hydraulique et des Hydrocarbures ; Vu le Décret D/2024/044/PRG/CNRD/SGG du 27 Février 2024, portant Nomination du Premier Ministre, Chef du Gouvernement ; Vu le Décret D/2024/051/PRG/CNRD/SGG du 05 Mars 2024, portant Structure du Gouvernement ;
+JO Mai 2024
+JOURNAL OFFICIEL DE LA REPUBLIQUE
+349
+Vu le Décret D/2024/054/PRG /CNRD/SGG du 13 Mars 2024, portant Nomination des Membres du Gouvernement ; Vu le Communiqué N°01 du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité ; Vu les nécessités de service;
+ARRETE: Article 1er: Les cadres dont les prénoms et noms suivent sont désignés pour la gestion de la période de grâce du Projet Urbain Eau de Guinée (PUEG) allant du 1er Avril au 29 Juillet 2024:
+1- Arafan BAYO : Coordonnateur par intérim du 1er avril au 29 juillet 2024; 2- lbrahima SANO : Responsable Administratif et Financier (RAF) par intérim du 1er avril au 29 juillet 2024; 3- Mamadou Alpha DIALLO, Assistant comptable du 1er avril au 31 mai 2024 ; 4- Fatoumata Sanguiana CAMARA, Stagiaire/Assistante Administrative du 1er avril au 31 mai 2024 ;

@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 10 Juin 2024
+Mahamadou Abdoulaye DIALLO
+MINISTERE DE L’ENERGIE, DE L’HYDRAULIQUE ET DES HYDROCARBURES

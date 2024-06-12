@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 12 Juin 2024
+Ousmane Gaoual DIALLO
+SECRETARIAT GENERAL DU GOUVERNEMENT

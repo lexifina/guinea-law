@@ -1,0 +1,7 @@
+# Texte intégral
+
+DECRET D/2024/120/PRG/CNRD/SGG DU 14 JUIN 2024, PORTANT RETRAIT DE LA DIGNITE DE GENERAL DE BRIGADE.
+LE PRESIDENT DE LA REPUBLIQUE, Vu la Charte de la Transition; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu le Statut Général et les Statuts Particuliers des Militaires ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 16 Septembre 2021, portant Prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021; Vu le Décret D/2024/044/PRG/CNRD/SGG du 27 Février 2024, portant Nomination du Premier Ministre, Chef du Gouvernement ; Vu le Décret D/2024/051/PRG/CNRD/SGG du 05 Mars 2024, portant Structure du Gouvernement ; Vu le Décret D/2024/054/PRG/CNRD/SGG du 13 Mars 2024, portant Nomination des Membres du Gouvernement; Vu le Communiqué N°001 du Comité National du Rassemblement pour le Développement (CNRD) du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité ;
+DECRETE: Article 1er: La dignité et l'appellation de Général de Brigade sont retirées au Général de Brigade Sadiba KOULIBALY Matricule 26541/G. Article 2 : L'ancien Général prend rang dans la catégorie des officiers supérieurs au grade de Colonel. Article 3: Le présent Décret, qui abroge toutes dispositions antérieures contraires, prend effet à compter de sa date de signature, sera enregistré et publié au Journal Officiel de la République.
+Conakry, le 14 Juin 2024
+Général de Corps d’Armée Mamadi DOUMBOUYA

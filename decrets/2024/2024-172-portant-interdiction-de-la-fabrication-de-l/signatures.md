@@ -1,0 +1,9 @@
+# Signatures
+
+Conakry, le 21 Septembre 2024 Général Mamadi DOUMBOUYA CHAPITRE III : SANCTIONS ADMINISTRATIVES Article 8 : Fabrication, importation et distribution des emballages et objets en plastique à usage unique Toute personne qui fabrique, importe et distribue en gros ou en détail les emballages et objets en plastique à usage unique est passible de la fermeture des activités, de la saisie de ces produits et d'une amende administrative fixée voie Réglementaire.
+Le Ministre en charge de l'Environnement détermine les modalités de gestion des emballages et objets en plastique à usage unique saisis susvisés, par voie réglementaire.
+Article 9 : Empiler ou jeter des déchets d'emballages et objets en plastique à usage unique dans un lieu non autorisé Toute personne qui empile ou jette des déchets d'emballages et objets en plastique à usage unique dans un lieu public ou privé non autorisé est passible d'une amende administrative, dont le montant est défini par voie réglementaire, et est tenue d'enlever ces déchets et de réparer les dommages qu'elle a causés.
+Article 10 : Récidive En cas de récidive des actes d'interdiction prévus dans le présent décret, l'amende administrative est portée au double.
+Article 11 : Délai de paiement d'une amende administrative Une personne qui se voit imposer une amende administrative conformément au présent Décret est tenue de s'en acquitter dans les sept (7) jours ouvrables suivant la réception d'un avis écrit avec une suspension temporaire de ses activités, le cas échéant.
+Si la personne visée à l'alinéa précédent se voit imposer l'amende administrative et ne respecte pas les dispositions dudit alinéa, elle paie le montant dû avec des intérêts de retard d'un pourcent (1 %) de ce montant pour chaque jour de retard.
+JO Septembre 2024 JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE 801 COUR SUPREME ASSEMBLEE GENERALE CONSULTATIVE OBJET : AVIS CONSULTATIF N°011 DU 07/05/2024 AVIS (VOIR LE DISPOSITIF)

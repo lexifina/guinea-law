@@ -1,0 +1,9 @@
+# Visas
+
+ARRETE CONJOINT AC/2024/1431/MIC/MEF/CAB/ SGG DU 18 OCTOBRE 2024, PORTANT FIXATION
+DES TARIFS APPLIQUES AUX PRESTATIONS ET SUPPORTS PUBLICITAIRES EN REPUBLIQUE DE GUINEE.
+LES MINISTRES,
+Vu la Charte de la transition ; Vu la Loi L/2016/075/AN du 30 Décembre 2016, portant Gouvernance Financière des Sociétés et Etablissements Publics en République de Guinée ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l’Administration Publique; Vu l’Ordonnance O/2021/001/PRG/CNRD/SGG du 16 septembre 2021, portant Prorogation des Lois Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2022/0043/PRG/SGG du 20 Janvier 2022, portant Attributions et Organisation du Ministère de l’Information et de la Communication ; Vu le Décret D/2022/578/PRG/CNRD/SGG du 12 Décembre 2022, portant Attributions et Organisation du Ministère de l’Economie et des Finances ; Vu le Décret D/2024/044/PRG/CNRD/SGG du 27 Février 2024, portant Nomination d’un Premier Ministre, Chef du Gouvernement ; Vu le Décret D/2024/051/PRG/CNRD/SGG du 05 Mars 2024, portant Structure du Gouvernement ; Vu le Décret D/2024/054/PRG/CNRD/SGG du 13 Mars 2024, portant Nomination des Membres du Gouvernement ; Vu le Communiqué N°01 du Comité National du Rassemblement pour le Développement (CNRD) du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité;
+ARRETENT:
+CHAPITRE I : OBJET ET CHAMP D’APPLICATION Article 1er : Le présent Arrêté conjoint fixe les tarifs appliqués aux prestations et supports publicitaires en République de Guinée. Il s’applique à tous les supports publicitaires, les prestations de service en publicité, le marketing mobile, les plateformes de diffusions télévisuelles, la diffusion de publicité et de publi-reportages.
+CHAPITRE 2 : DEFINITION DES TERMES

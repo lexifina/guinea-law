@@ -1,0 +1,4 @@
+# Signatures
+
+Conakry, le 21 Octobre 2024 Dr Diaka SIDIBE
+MINISTERE DE LA SANTE ET DE L'HYGIENE PUBLIQUE.

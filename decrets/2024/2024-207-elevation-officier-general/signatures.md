@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 04 Novembre 2024
+Djami DIALLO
+MINISTERE DE LA SANTE ET L’HYGIENE PUBLIQUE

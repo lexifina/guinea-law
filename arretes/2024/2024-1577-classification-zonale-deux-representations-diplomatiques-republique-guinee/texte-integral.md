@@ -1,0 +1,9 @@
+# Texte intégral
+
+ARRETE A/2024/1577/MAEIAGE/CAB/SGG DU 15 NOVEMBRE 2024, PORTANT CLASSIFICATION ZONALE DE DEUX REPRESENTATIONS DIPLOMATIQUES DE LA REPUBLIQUE DE GUINEE.
+LE MINISTRE, Vu la Charte de la Transition; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de Administration Publique ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 16 Septembre 2021, portant Prorogation des Lois nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2022/581/PRG/CNRD/SGG du 13 Décembre 2022, portant Attributions et Organisation du Ministère des Affaires Etrangères, de l'Intégration Africaine et des Guinéens établis à l'Étranger ; Vu le Décret D/2023/131/PRG/CNRD/SGG du 29 Mai 2023, portant Attributions et Organisation des Services Extérieurs du Ministère des Affaires Etrangères, de l'Intégration Africaine et des Guinéens établis à l'Étranger; Vu le Décret D/2024/044/PRG/CNRD/SGG du 27 Février 2024, portant Nomination du Premier Ministre, Chef du Gouvernement ; Vu le Décret D/2024/051/PRG/CNRD/SGG du 05 Mars 2024, portant Structure du Gouvernement; Vu le Décret D/2024/054/PRG/CNRD/SGG du 13 Mars 2024, portant Nomination des Membres du Gouvernement ;
+Vu le Communiqué N°001 du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité ; Vu les nécessités de service;
+ARRETE: Article 1er : Le Présent Arrêté porte sur le reclassement à titre spécial de deux Ambassades de la République de Guinée en zone A: - La Havane - Kigali. Article 2: Le présent Arrêté, qui abroge toutes dispositions antérieures, prend effet à compter de sa date de signature, sera enregistré et publié au Journal Officiel de la République.
+Conakry, le 15 Novembre 2024
+Dr. Morissanda KOUYATE
+MINISTERE DE L’ENSEIGNEMENT SUPERIEUR, DE LA RECHERCHE SCIENTIFIQUE ET DE L’INNOVATION

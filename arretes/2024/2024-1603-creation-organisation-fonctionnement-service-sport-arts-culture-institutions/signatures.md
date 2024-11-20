@@ -1,0 +1,7 @@
+# Signatures
+
+Conakry, le 20 Novembre 2024
+Alpha Bacar BARRY
+JO Novembre 2024
+JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE
+1122

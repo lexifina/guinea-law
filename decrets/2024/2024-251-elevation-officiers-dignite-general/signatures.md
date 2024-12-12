@@ -1,0 +1,7 @@
+# Signatures
+
+Conakry, le 12 Décembre 2024
+Général Mamadi DOUMBOUYA
+JO Décembre 2024
+JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE
+1191

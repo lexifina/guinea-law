@@ -1,0 +1,7 @@
+# Visas
+
+ARRETE A/2025/012/MEF/CAB/SGG DU 14 JANVIER 2025, PORTANT CREATION, ATTRIBUTIONS ET COMPOSITION DU COMITE DE PILOTAGE DU PROCESSUS D'EVALUATION DU SYSTEME DE PASSATION DES MARCHES PUBLICS SUIVANT LA METHODOLOGIE MAPS II
+LE MINISTRE,
+Vu la Charte de la Transition ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique; Vu la Loi L/2018/028/AN portant modification de la Loi L/2012/020/CNT du 11 Octobre 2012, fixant les Règles régissant Passation, le Contrôle et la Régulation des Marchés Publics ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 16 Septembre 2021, portant prorogation des Loi Nationales, des Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2019/333/PRG/SGG du 17 Décembre 2019, portant Code des Marchés Publics; Vu le Décret D/2022/578/PRG/CNRD/SGG du 12 Décembre 2022, portant Attributions et Organisation du Ministère de l'Economie et des Finances ; Vu le Décret D/2024/044/PRG/CNRD/SGG du 27 Février 2024, portant nomination du Premier Ministre, Chef du Gouvernement; Vu le Décret D/2024/051/PRC/CNRD/SGG du 05 Mars 2024, portant Structure du Gouvernement; Vu le Décret D/2024/054/PRG/CNRD/SGG du 13 Mars 2024, portant nomination des membres du Gouvernement; Vu le communiqué N°001 du 05 Septembre 2021, portant Prise Effective du pouvoir par les Forces de Défense et de Sécurité ; Vu les nécessités de services ;
+ARRETE:
+TITRE I : DISPOSITIONS GENERALES

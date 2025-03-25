@@ -1,0 +1,6 @@
+# Visas
+
+ARRETE A/2025/244/PM/CAB/SGG DU 25 MARS 2025, PORTANT CLASSEMENT DES BIENS CULTURELS, NATURELS, MIXTES ET BIENS CULTURELS IMMATERIELS GUINEENS DE VALEURS EXCEPTIONNELLES COMME PATRIMOINE CULTUREL ET NATUREL NATIONAL
+LE PREMIER MINISTRE,
+Vu la Charte de la Transition ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l'Administration Publique ; Vu la Loi L/2019/027/AN du 07 Juin 2019, portant Statut Général des Agents de l'État ; Vu l'Ordonnance O/2021/001/PRG/CNRD/SGG du 16 Septembre 2021, portant Prorogation des Lois Nationales, Conventions, Traités et Accords Internationaux en vigueur à la date du 05 Septembre 2021 ; Vu le Décret D/2022/0474/PRG/CNRG/SGG, portant Attributions, Organisation et Fonctionnement de la Primature ; Vu le Décret D/2024/0044/PRG/CNRD/SGG du 27 Février 2024, portant Nomination du Premier Ministre, Chef de Gouvernement ; Vu le Décret D/2024/051 /PRG/CNRD/SGG du 05 Mars 2024, portant Structure du Gouvernement ; Vu le Décret D/2024/054/PRG/CNRD/SGG du 13 Mars 2024, portant Nomination des Membres du Gouvernement ; Vu le Communiqué N°001 du 05 Septembre 2021, portant Prise Effective du Pouvoir par les Forces de Défense et de Sécurité ;
+ARRETE:

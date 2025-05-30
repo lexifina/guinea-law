@@ -1,8 +1,8 @@
-# Loi n° 2015/26/AN du 14 septembre 2015 Portant Code de la pêche maritime
+# Loi du 30 mai 2025 Ordinaire L/2025/019/CNT Portant Code de la Pêche Maritime
 
-- Source : FAOLEX (FAO Legal Database), record LEX-FAOC158572, <https://faolex.fao.org/en/documents/LEX-FAOC158572/loi-n-2015-26-an-du-14-septembre-2015-portant-code-de-la-pec-gin-2015>
-- Fichier : <https://faolex.fao.org/docs/pdf/gui158572.pdf>
-- Date : 2015-09-14 (date de la loi d’après son intitulé (adoption par l’Assemblée) ; la date de publication au Journal officiel n’est pas donnée par la source)
+- Source : FAOLEX (FAO Legal Database), record LEX-FAOC238763, <https://faolex.fao.org/en/documents/LEX-FAOC238763/loi-ordinaire-l-2025-019-cnt-portant-code-de-la-peche-mariti-gin-2025>
+- Fichier : <https://faolex.fao.org/docs/pdf/gui238763.pdf>
+- Date : 2025-05-30 (date du texte selon la fiche FAOLEX (date_of_text), l’intitulé ne la donnant pas ; la date de publication au Journal officiel n’est pas donnée par la source)
 - Texte : couche texte fournie par l’éditeur sur un document numérisé (non relue)
-- Unités : 248 articles
+- Unités : 190 articles
 - Version : texte d’origine publié par la source ; les modifications ultérieures ne sont pas appliquées.

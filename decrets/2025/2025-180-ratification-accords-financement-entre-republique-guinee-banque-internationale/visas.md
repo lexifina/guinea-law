@@ -1,0 +1,8 @@
+# Visas
+
+DECRET D/2025/180/PRG/SGG29 DU 29 SEPTEMBRE 2025, PORTANT RATIFICATION DES ACCORDS DE FINANCEMENT ENTRE LA REPUBLIQUE DE GUINEE ET LA BANQUE INTERNATIONALE POUR LA RECONSTRUCTION ET LE DEVELOPPEMENT ET L’ASSOCIATION INTERNATIONALE DE DEVELOPPEMENT (IDA), RELATIFS AU PROJET DE TRANSFORMATION DU SYSTEME DE SANTE, POUR UN MONTANT DE QUATRE-VINGT-QUINZE MILLIONS DE DOLLARS AMERICAINS (95 000 000 US), SIGNES LE 1ER OCTOBRE 2024
+LE PRÉSIDENT DE LA RÉPUBLIQUE, Vu la Constitution ; Vu le Décret D/2025/181/PRG/SGG du 30 Septembre 2025, portant promulgation de la Loi L/2025/022/CNT du 13 Août 2025, portant autorisation de ratification de l’Accord de prêt entre la République de Guinée et le Fonds Africain de Développement (FAD) relatif au financement du projet d’aménagement de la route inter-Etats Labé-Mali (ville)-KEDOUGOU-FONGOLEMBI ;
+DECRETE :
+LE PRESIDENT DE LA REPUBLIQUE,
+Vu la Constitution ; Vu la Loi Ordinaire L/2025/021/CNT du 27 Août 2025; Vu le Décret D/2025/179/PRG/SGG du 29 Septembre 2025, portant promulgation de la Loi Ordinaire L/2025/021/ CNT du 27 Août 2025 ;
+DECRETE :

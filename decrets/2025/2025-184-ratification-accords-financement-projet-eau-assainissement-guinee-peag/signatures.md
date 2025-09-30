@@ -1,0 +1,6 @@
+# Signatures
+
+Conakry, le 07 Octobre 2025
+Général Mamadi DOUMBOUYA
+ARRETES
+MINISTERE DU TRAVAIL ET DE LA FONCTION PUBLIQUE

@@ -1,0 +1,5 @@
+# Visas
+
+LOI ORGANIQUE L/2025/042/CNT DU 26 DECEMBRE 2025, FIXANT LA LISTE DES FONCTIONS CIVILES AUXQUELLES LE PRÉSIDENT DE LA RÉPUBLIQUE NOMME
+LE CONSEIL NATIONAL DE LA TRANSITION, Vu la Constitution ; Après avoir examiné et en avoir délibéré en sa séance plénière du 26 Décembre 2025 ;
+Adopte la Loi organique dont la teneur suit : CHAPITRE PREMIER: DES DISPOSITIONS GÉNÉRALES

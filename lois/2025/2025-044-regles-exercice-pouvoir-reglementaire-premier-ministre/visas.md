@@ -1,0 +1,6 @@
+# Visas
+
+LOI ORDINAIRE L/2025/044/CNT DU 26 DECEMBRE 2025, FIXANT LES RÈGLES RELATIVES À L’EXERCICE DU POUVOIR RÈGLEMENTAIRE DU PREMIER MINISTRE
+LE CONSEIL NATIONAL DE LA TRANSITION,
+Vu la Constitution ; Après avoir examiné et en avoir délibéré en sa séance plénière du 26 Décembre 2025 ;
+Adopte la loi dont la teneur suit: CHAPITRE PREMIER: DES DISPOSITIONS GÉNÉRALES

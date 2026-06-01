@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry,le 01 Juin 2026
+Aboubacar CAMARA
+MINISTERE DE LA FEMME, DE LA FAMILLE ET DES SOLIDARITES

@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 05 Juin 2026
+Facinet SYLLA
+MINISTERE DE LA SECURITE ET DE LA PROTECTION CIVILE

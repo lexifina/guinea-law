@@ -1,0 +1,9 @@
+# Visas
+
+ARRETE A/2026/289/MI/CAB/SGG DU 05 JUIN 2026, PORTANT AUTORISATION RELATIVE À LA CONSTRUCTION DE SEPT (07) PONTS, UN TUNNEL POUR LE PASSAGE D’UN CONVOYEUR À BANDE DE 128 KM TRAVERSANT LA RN03 À DUBRÉKA EN FAVEUR DE LA SOCIÉTÉ SILVER VALLEY INTERNATIONAL SA (GUINÉE), DANS LES COMMUNES RURALES DE SANGARÉAH, BANGOUYAH, KHORIRA ET FALÉSSADÉ ; PRÉFECTURES DE PITA, KINDIA ET DUBRÉKA.
+LE MINISTRE, Vu la Constitution ; Vu la Loi L/2013/053/CNT 006/CNT du 08 Avril 2013, amendant la Loi L/2011 /006/CNT du 09 Septembre 2011, instituant le code Minier de la République de Guinée, en son article 120 ; Vu la Loi L/2018//025/AN du 03 juillet 2018, portant organisation Générale de l’Administration Publique; Vu le Décret D/2026/005/PRG/SGG du 26 Janvier 2026, portant nomination du Premier Ministre, Chef du Gouvernement ; Vu le Décret D/2026/006/PRG/SGG du 26 Janvier 2026, portant Structure du Gouvernement ; Vu les Décrets D/2026/008, 009, 010 et 016/PRG/ SGG en date du 02, 03, 04 Février 2026, portant nomination des Membres du Gouvernement ; Vu le Décret D/2026/019/PRG/SGG du 09 Février 2026, portant Mission des Services de la Primature, des Ministères et des Secrétariats Généraux ; Vu le Décret D/2026/020/PRG/SGG du 12 Mars 2026, déterminant les services de la Primature, des Ministères et des Secrétariats Généraux appartenant à la structure du Gouvernement ; Vu les Orientations du Schéma National de l’Aménagement du Territoire ; Vu la demande d’autorisation relative à la construc-
+JO Juin 2026
+JOURNAL OFFICIEL DE LA REPUBLIQUE DE GUINEE
+369
+tion de sept (07) ponts et d’un tunnel de 1246m de longueur et 16m de diamètre dans la chaîne de du mont Kakoulima (zone de Taban) pour le passage d’un convoyeur à bande de 128 Km traversant la RN03, dans les communes rurales de Sangaréah, Bangouyah, Khorira et Faléssadé, dans les Préfectures de Pita, Kindia et Dubréka en faveur de la Société Silver Valley International SA (Guinée).
+ARRETE:

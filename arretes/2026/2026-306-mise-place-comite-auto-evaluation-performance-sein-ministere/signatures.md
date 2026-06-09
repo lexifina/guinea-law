@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 09 Juin 2026
+Dre Diaka SIDIBE
+MINISTERE DE LA PECHE ET DE L’ECONOMIE MARITIME

@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 17 Juin 2026
+Laye Sékou CAMARA
+MINISTERE DE L’ECONOMIE, DES FINANCES ET DU BUDGET

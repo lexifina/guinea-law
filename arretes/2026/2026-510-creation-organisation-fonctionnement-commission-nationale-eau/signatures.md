@@ -1,0 +1,5 @@
+# Signatures
+
+Conakry, le 08 Juillet 2026
+Aboubacar CAMARA
+MINISTERE DE L’ECONOMIE,DES FINANCES ET DU BUDGET

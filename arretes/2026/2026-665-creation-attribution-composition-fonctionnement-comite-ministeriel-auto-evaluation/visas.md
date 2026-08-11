@@ -1,0 +1,5 @@
+# Visas
+
+ARRETE A/2026/665/MI/CAB/SGG DU 11 AOUT 2026, PORTANT CREATION, ATTRIBUTION, COMPOSITION ET FONCTIONNEMENT DU COMITE MINISTERIEL D’AUTO-EVALUATION DE LA PERFORMANCE.
+LE MINISTRE, Vu la Constitution ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant Organisation Générale de l‘Administration Publique ; Vu la Loi L/2019/027/AN du 07 Juin 2019, portant Statut Général des Agents de l’Etat ; Vu le Décret D/2026/006/PRG/SGG du 26 Janvier 2026, portant Structure du Gouvernement ; Vu le Décret D/2026/019/PRG/SGG du 09 Février 2026, portant Attributions des des Ministères et Secrétariats Généraux appartenant à la Structure du Gouvernement ; Vu le Décret D/2026/020/PRG/SGG du 12 Mars 2026, déterminant les services de la primature, des ministères et secrétariats généraux appartenant à la structure du Gouvernement ; Vu le Décret D/2026/222/PRG/SGG du 23 Juillet 2026, modifiant et complétant la Structure du Gouvernement ; Vu le Décret D/2026/224/PRG/SGG du 27 Juillet, portant nomination des Membres Gouvernement ;
+II. COMPOSITION

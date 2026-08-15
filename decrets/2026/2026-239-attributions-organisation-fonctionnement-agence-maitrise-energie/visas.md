@@ -1,0 +1,7 @@
+# Visas
+
+DECRET D/2026/239/PRG/SGG DU 15 AOUT 2026, PORTANT ATTRIBUTIONS, ORGANISATION ET FONCTIONNEMENT DE L’AGENCE DE LA MAITRISE DE L’ENERGIE.
+LE PRESIDENT DE LA REPUBLIQUE,
+Vu la Constitution ; Vu loi L/2017/056/AN du 08 Décembre 2017, modifiant certaines dispositions de la Loi L/2016/075/AN du 30 Décembre 2016, portant gouvernance Financière des sociétés et établissements publics en République de Guinée ; Vu la Loi L/2018/025/AN du 03 Juillet 2018, portant organisation générale de l’Administration publique ; Vu le Décret D/2018/239/PRG/SGG du 28 Septembre 2018, fixant les conditions d’application de la Loi L/2017/056/AN du 08 Décembre 2017, modifiant certaines dispositions de la Loi L/2016/075/AN du 30 Décembre 2016, portant gouvernance Financière des sociétés et établissements publics en République de Guinée ; Vu le Décret D/2026/006/PRG/SGG du 26 Janvier 2026, portant Structure du Gouvernement ; Vu le Décret D/2026/019/PRG/SGG du 09 Février 2026, portant attributions des ministères et secrétariats généraux appartenant à la structure du Gouvernement ; Vu le Décret D/2026/020/PRG/SGG du 12 Mars 2026, déterminant les Services de la Primature, des Ministères et des Secrétariats Généraux appartenant à la Structure du Gouvernement ; Vu le Décret D/2026/222/PRG/SGG du 23 Juillet 2026, modifiant et complétant la structure du Gouvernement ; Vu le Décret D/2026/224/PRG/SGG du 27 Juillet 2026, portant nomination des membres du Gouvernement ;
+DECRETE:
+CHAPITRE I : DISPOSITIONS GENERALES

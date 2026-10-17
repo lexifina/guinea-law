@@ -1,0 +1,6 @@
+# Visas
+
+LOI ORDINAIRE L/2026/004/AN DU 17 OCTOBRE 2026, PORTANT AUTORISATION DE RATIFICATION DE L’ACCORD DE PRÊT RELATIF AU PROJET DE CONSTRUCTION ET DE BITUMAGE DE LA ROUTE NATIONALE LABÉ-TOUGUÉ, Y COMPRIS LA BRETELLE BANTI-KOUBIA EN BÉTON BITUMINEUX ET DU PONT SUR LE BAFING.
+L’ASSEMBLÉE NATIONALE,
+Vu la Constitution ; Vu le Règlement intérieur de l’Assemblée nationale; Après avoir examiné et en avoir délibéré en sa séance plénière du 17 Octobre 2026 ;
+Adopte la Loi dont la teneur suit:

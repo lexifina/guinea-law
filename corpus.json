@@ -928,6 +928,17 @@
    "articles": 608
   },
   {
+   "id": "codes/code-petrolier",
+   "kind": "loi",
+   "number": "L/2014/034/AN",
+   "date": "2014-12-23",
+   "title": "Loi L/2014/034/AN du 23 décembre 2014 portant code pétrolier",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC158564/loi-l-2014-n-034-an-du-23-decembre-2014-portant-code-petroli-gin-2014",
+   "file": "https://faolex.fao.org/docs/pdf/gui158564.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 2
+  },
+  {
    "id": "constitutions-anterieures/constitution-2010",
    "kind": "constitution",
    "number": "",
@@ -1564,6 +1575,17 @@
    "file": "https://faolex.fao.org/docs/pdf/gui241068.pdf",
    "text_layer": "born-digital",
    "articles": 11
+  },
+  {
+   "id": "lois/2017/sn-0526-l-2017-0040-an-portant-code-revise-des",
+   "kind": "loi",
+   "number": "",
+   "date": "2017-05-26",
+   "title": "Loi du 26 mai 2017 L/2017/0040/AN Portant code révisé des collectivités locales de la République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC219608/l-2017-n-0040-an-portant-code-revise-des-collectivites-local-gin-2017",
+   "file": "https://faolex.fao.org/docs/pdf/gui219608.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 581
   },
   {
    "id": "lois/2018/sn-0703-l-2018-025-an-portant-organisation-generale-de-l",

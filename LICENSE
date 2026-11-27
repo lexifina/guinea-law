@@ -17,6 +17,18 @@ spacing, line-end hyphens and list bullets were normalised; page numbers, runnin
 promulgation decree and the signature lines were removed; and the text was arranged as git commits credited to the
 texts concerned. The wording of the law was not changed. The Journal officiel does not endorse this repository.
 
+Texts added on 27 November 2026 come from official Guinean sites (apip.gov.gn; the Assemblée nationale archive
+hosted at cnt.gov.gn; ministry sites), each named in its commit's Source trailer and folder README, and, as
+secondary copies, from:
+
+  FAOLEX, the FAO legal database (https://www.fao.org/faolex/), Food and Agriculture Organization of the United
+  Nations. FAO terms: materials may be reproduced for non-commercial purposes with acknowledgement of FAO as the
+  source (https://www.fao.org/contact-us/terms/en/). FAOLEX copies the texts as published in Guinea.
+  WIPO Lex (https://www.wipo.int/wipolex/), World Intellectual Property Organization, where a text came from it.
+
+Not used for new texts: the Journal officiel site (journal-officiel.sgg.gov.gn), whose legal notice forbids any
+reproduction of its content without prior express authorisation of the Secrétariat général du Gouvernement.
+
 Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are
 dedicated to the public domain under CC0 1.0 Universal:
 https://creativecommons.org/publicdomain/zero/1.0/legalcode

@@ -11,11 +11,11 @@ The law of the Republic of Guinea as a git history: one file per provision, each
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Guinea's national law, which global-law reads at `guinea/national/acts/`.
 
-**What is in it now:** three acts, each in one version: the Constitution adopted by the referendum of 21 September 2025 (the preamble and 199 articles), the Charte de la Transition of 27 September 2021 (the preamble and 84 articles) and the Code civil, Loi L/2019/035/AN of 4 July 2019 (1,636 articles). The `README.md` in each act's folder lists every provision.
+**What is in it now:** 159 texts, each in the version its source publishes: the Constitution adopted by the referendum of 21 September 2025 (the preamble and 199 articles), the Charte de la Transition of 27 September 2021 (the preamble and 84 articles), 16 codes ([code-civil](codes/code-civil/), [code-de-l-eau](codes/code-de-l-eau/), [code-de-l-environnement](codes/code-de-l-environnement/), [code-de-la-peche-continentale](codes/code-de-la-peche-continentale/), [code-de-la-peche-maritime](codes/code-de-la-peche-maritime/), [code-de-la-sante-publique](codes/code-de-la-sante-publique/), [code-de-laquaculture](codes/code-de-laquaculture/), [code-de-protection-de-la-faune-sauvage-et-reglementation-de](codes/code-de-protection-de-la-faune-sauvage-et-reglementation-de/), [code-des-investissements](codes/code-des-investissements/), [code-du-travail](codes/code-du-travail/), [code-maritime](codes/code-maritime/), [code-minier](codes/code-minier/), [code-pastoral](codes/code-pastoral/), [code-penal](codes/code-penal/), [code-petrolier](codes/code-petrolier/), [code-revise-des-collectivites-locales](codes/code-revise-des-collectivites-locales/)), among them the Code civil of 2019 (1,636 articles), the Code du travail of 2014 and the Code pénal of 1998, and 10 lois, 4 ordonnances, 46 décrets, 79 arrêtés and 1 ministerial décision, and the Constitution of 7 May 2010 ([constitutions-anterieures/constitution-2010/](constitutions-anterieures/constitution-2010/)), filed by kind and year ([STRUCTURE.md](STRUCTURE.md), list in [`corpus.json`](corpus.json)). The `README.md` in each act's folder gives its source and date.
 
 **Why one version each.** The Journal officiel publishes each issue as a PDF and no consolidated or dated versions, so a history is rebuilt by applying each amending law in turn. No law amending any of the three has been found, so each is its text as enacted.
 
-Each act has its own folder of article files: `constitution/`, `charte-de-la-transition/` and `code-civil/` (`constitution/art-044.md` is Article 44 of the Constitution, the President's term of office; `code-civil/art-0001.md` is Article 1 of the Code civil). The Constitution and the Charte have their preambles in `preambule.md`, and [`code-civil/plan.md`](code-civil/plan.md) lists the Code civil's headings, each with the first article under it.
+Each act has its own folder of article files: `constitution/`, `charte-de-la-transition/`, `codes/<code>/` and `lois/<year>/<number>-<subject>/` (likewise `ordonnances/`, `decrets/`, `arretes/`) (`constitution/art-044.md` is Article 44 of the Constitution, the President's term of office; `codes/code-civil/dispositions-preliminaires/art-0001.md` is Article 1 of the Code civil, whose articles are filed by livre). The Constitution and the Charte have their preambles in `preambule.md`, and [`codes/code-civil/plan.md`](codes/code-civil/plan.md) lists the Code civil's headings, each with the first article under it.
 
 The text is in French, as the Journal officiel prints it. An English translation is not part of this record.
 
@@ -53,7 +53,8 @@ Each commit is dated at noon, Africa/Conakry (UTC), on the day the version took 
 
 - the Constitution "entre en vigueur à compter de sa date de promulgation" (art. 199): 26 September 2025, by Décret D/2025/176/PRG/CNRD/SGG (Journal officiel n° 2025-12, numéro spécial 3);
 - the Charte "prend effet à partir de sa date de signature" (art. 84): 27 September 2021 (Journal officiel n° 2021-11, pages 532 to 536);
-- the Code civil "prend effet à compter de la date de sa promulgation" (art. 1636): 26 July 2019, by Décret D/2019/222/PRG/SGG, overriding its own art. 1er (laws bind from the day after publication).
+- the Code civil "prend effet à compter de la date de sa promulgation" (art. 1636): 26 July 2019, by Décret D/2019/222/PRG/SGG, overriding its own art. 1er (laws bind from the day after publication);
+- the other texts (added on 27 November 2026) are dated on the day their title carries: for a loi, the day the Assembly adopted it, which its number carries, since their source gives neither the promulgation nor the Journal officiel day; for an ordonnance, décret or arrêté, the day it was signed; failing that, the FAOLEX record's date. Each commit says which in its `In-force-basis` trailer.
 
 Each commit is credited to the act itself, as enacted (`git log --author` names laws); the committer is always Lexifina.
 
@@ -69,9 +70,10 @@ Each commit is credited to the act itself, as enacted (`git log --author` names 
 
 - **Issues that could not be searched.** Thirty issues listed from July 2019 to 2022 are image scans, and one listed issue (2025-11 spécial n° 2) returns an error; an amendment printed only there would be missed.
 - **The end of the Charte.** Article 196 of the Constitution keeps the organs of the transition until the new institutions are installed; no Journal officiel text dates that, so the Charte has no closing commit and still reads as current.
-- **Earlier constitutions** (among them those of 2010 and 2020; the 2020 issues are scans) and the other codes and laws.
+- **Earlier constitutions** other than that of 2010 (among them that of 2020; the 2020 issues are scans), the Code pénal and Code de procédure pénale of 2016, and any text that only the Journal officiel site publishes: its legal notice forbids any reproduction without the prior express authorisation of the Secrétariat général du Gouvernement, so no new text is taken from it.
+- **Amended versions** of the codes and laws added on 27 November 2026: each is the original text its source publishes. 154 of them are secondary copies (FAOLEX, WIPO Lex: `Source-status` trailer), 52 of those from the publisher's text layer over a scan (`Text-source: publisher OCR`, not proofread).
 - **Headings** of the Constitution and the Charte are left out (each file starts with "# Article N"); the Code civil's are in `plan.md`. Promulgation decrees and signature lines are left out.
-- **Texts published only as scanned images**: no OCR.
+- **Texts published only as scanned images**: no OCR (372 texts left out for this reason or for an unreadable text layer).
 
 ## Sources
 
@@ -79,10 +81,12 @@ Each commit is credited to the act itself, as enacted (`git log --author` names 
 | --- | --- | --- | --- |
 | [Journal officiel de la République de Guinée](https://journal-officiel.sgg.gov.gn) (Secrétariat général du Gouvernement) | Official gazette, one PDF per issue | no | The Constitution (n° 2025-12, numéro spécial 3) and the Charte (n° 2021-11); every later issue searched for amendments |
 | [Codes en vigueur](https://journal-officiel.sgg.gov.gn/fr/textes-officiels/les-codes-consolides.html) (same site) | The codes in force, as Journal officiel issues | no | The Code civil: Journal officiel numéro spécial of August 2019, pages 02 to 85 |
+| [FAOLEX](https://www.fao.org/faolex/en/) (FAO) | Copies of the published texts, as PDF | no | Secondary copy: most of the codes, lois, ordonnances, décrets and arrêtés added on 27 November 2026; non-commercial use with attribution |
+| Official Guinean sites: [APIP](https://apip.gov.gn), the Assemblée nationale archive on the [CNT](https://cnt.gov.gn) site, ministries | PDFs published by the administration | no | The Code du travail (APIP); scans without a text layer are left out |
 
 ## Licence
 
-See [`LICENSE`](LICENSE). The texts are official legal texts of the Republic of Guinea, from the Journal officiel de la République de Guinée (Secrétariat général du Gouvernement), reproduced with that attribution; the Journal officiel publishes no licence for them, and their copyright status is not confirmed. Lexifina's own contributions (the arrangement, commit messages, tables and tools) are CC0 1.0.
+See [`LICENSE`](LICENSE). The texts are official legal texts of the Republic of Guinea, from the Journal officiel de la République de Guinée (Secrétariat général du Gouvernement), reproduced with that attribution; the Journal officiel publishes no licence for them, and their copyright status is not confirmed. The texts added on 27 November 2026 come from official Guinean sites and from FAOLEX (non-commercial use with attribution). Lexifina's own contributions (the arrangement, commit messages, tables and tools) are CC0 1.0.
 
 No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
 

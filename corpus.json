@@ -1,0 +1,249 @@
+{
+ "corpus": "gn/national/acts",
+ "jurisdiction": "Guinea",
+ "generated_from": "runner state",
+ "acts": [
+  {
+   "id": "arretes/1994/0003-9-portant-reglementation-de-lexercice-de-la-peche",
+   "kind": "arrete",
+   "number": "0003/9/MARA/CAB",
+   "date": "1994-02-03",
+   "title": "Arrêté n° 0003/9/MARA/CAB du 03/02/1994 portant règlementation de l’exercice de la pêche industrielle et de la pêche artisanale avancée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC147181/arrete-n-0003-9-mara-cab-du-03-02-1994-portant-reglementatio-gin-1994",
+   "file": "https://faolex.fao.org/docs/pdf/gui147181.pdf",
+   "text_layer": "born-digital",
+   "articles": 23
+  },
+  {
+   "id": "arretes/1994/006-9-portant-definition-des-dispositions-relatives-aux",
+   "kind": "arrete",
+   "number": "006/9/MARA/CAB",
+   "date": "1994-02-03",
+   "title": "Arrêté n° 006/9/MARA/CAB du 03/02/1994 portant définition des dispositions relatives aux maillages et aux engins de pêche autorisés",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC147184/arrete-n-006-9-mara-cab-du-03-02-1994-portant-definition-des-gin-1994",
+   "file": "https://faolex.fao.org/docs/pdf/gui147184.pdf",
+   "text_layer": "born-digital",
+   "articles": 3
+  },
+  {
+   "id": "arretes/1995/95-6822-instituant-le-controle-phytosanitaire-des",
+   "kind": "arrete",
+   "number": "95/6822/MAEF/SGG",
+   "date": "1995-12-13",
+   "title": "Arrêté n° 95/6822/MAEF/SGG du 13 décembre 1995 Instituant le contrôle phytosanitaire des végétaux à l’importation et à l’exportation en République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC146514/arrete-n-95-6822-maef-sgg-du-13-decembre-1995-instituant-le-gin-1995",
+   "file": "https://faolex.fao.org/docs/pdf/gui146514.pdf",
+   "text_layer": "born-digital",
+   "articles": 5
+  },
+  {
+   "id": "arretes/1996/2791-96-relatif-au-travail-des-enfants",
+   "kind": "arrete",
+   "number": "2791MTASE-DNTLS-96",
+   "date": "1996-04-22",
+   "title": "Arrêté n° 2791 MTASE-DNTLS-96 du 22 avril 1996 relatif au travail des enfants",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC169102/arrete-n-2791-mtase-dntls-96-du-22-avril-1996-relatif-au-tra-gin-1996",
+   "file": "https://faolex.fao.org/docs/pdf/gui169102.pdf",
+   "text_layer": "born-digital",
+   "articles": 13
+  },
+  {
+   "id": "arretes/2013/2013-4267-portant-code-de-conduite-du-corps-paramilitaire",
+   "kind": "arrete",
+   "number": "A/2013/4267/MEEF/CAB/SGG",
+   "date": "2013-08-13",
+   "title": "Arrêté A/2013/4267/MEEF/CAB/SGG du 13 août 2013, portant code de conduite du corps paramilitaire des conservateurs de la nature",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC173945/arrete-a-2013-4267-meef-cab-sgg-du-13-aout-2013-portant-code-gin-2013",
+   "file": "https://faolex.fao.org/docs/pdf/gui173945.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 19
+  },
+  {
+   "id": "codes/code-civil",
+   "kind": "loi",
+   "number": "",
+   "date": "2019-07-04",
+   "title": "Loi du 4 juillet 2019 ordinaire L/2019/035/AN portant Code Civil de la République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC235967/loi-ordinaire-l-2019-035-an-portant-code-civil-de-la-republi-gin-2019",
+   "file": "https://faolex.fao.org/docs/pdf/gui235967.pdf",
+   "text_layer": "born-digital",
+   "articles": 42
+  },
+  {
+   "id": "codes/code-de-l-eau",
+   "kind": "loi",
+   "number": "",
+   "date": "1994-02-14",
+   "title": "Loi du 14 février 1994 nº L/94/005/CTRN portant Code de l'eau",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC004825/loi-n-l-94-005-ctrn-portant-code-de-l-eau-gin-1994",
+   "file": "https://faolex.fao.org/docs/pdf/gui4825.pdf",
+   "text_layer": "born-digital",
+   "articles": 62
+  },
+  {
+   "id": "codes/code-de-l-environnement",
+   "kind": "loi",
+   "number": "L/2019/0034/AN",
+   "date": "2019-07-04",
+   "title": "Loi L/2019/0034/AN du 04 juillet 2019, portant Code de l'Environnement de la République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC207597/loi-l-2019-0034-an-du-04-juillet-2019-portant-code-de-l-envi-gin-2019",
+   "file": "https://faolex.fao.org/docs/pdf/gui207597.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 192
+  },
+  {
+   "id": "codes/code-de-la-peche-continentale",
+   "kind": "loi",
+   "number": "2015/27/AN",
+   "date": "2015-09-14",
+   "title": "Loi n° 2015/27/AN du 14 septembre 2015 Portant Code de la pêche continentale",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC158566/loi-n-2015-27-an-du-14-septembre-2015-portant-code-de-la-pec-gin-2015",
+   "file": "https://faolex.fao.org/docs/pdf/gui158566.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 41
+  },
+  {
+   "id": "codes/code-de-la-peche-maritime",
+   "kind": "loi",
+   "number": "",
+   "date": "2025-05-30",
+   "title": "Loi du 30 mai 2025 Ordinaire L/2025/019/CNT Portant Code de la Pêche Maritime",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC238763/loi-ordinaire-l-2025-019-cnt-portant-code-de-la-peche-mariti-gin-2025",
+   "file": "https://faolex.fao.org/docs/pdf/gui238763.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 190
+  },
+  {
+   "id": "codes/code-de-la-sante-publique",
+   "kind": "loi",
+   "number": "L/97/021/AN",
+   "date": "1997-06-19",
+   "title": "Loi L/97/021/AN du 19 juin 1997 portant Code de la santé publique de la République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC246931/loi-l-97-021-an-du-19-juin-1997-portant-code-de-la-sante-pub-gin-1997",
+   "file": "https://faolex.fao.org/docs/pdf/gui246931.pdf",
+   "text_layer": "born-digital",
+   "articles": 314
+  },
+  {
+   "id": "codes/code-de-laquaculture",
+   "kind": "loi",
+   "number": "2015/28/AN",
+   "date": "2015-09-14",
+   "title": "Loi n° 2015/28/AN du 14 septembre 2015 Portant Code de l’aquaculture",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC158569/loi-n-2015-28-an-du-14-septembre-2015-portant-code-de-l-aqua-gin-2015",
+   "file": "https://faolex.fao.org/docs/pdf/gui158569.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 47
+  },
+  {
+   "id": "codes/code-de-protection-de-la-faune-sauvage-et-reglementation-de",
+   "kind": "loi",
+   "number": "",
+   "date": "2018-06-20",
+   "title": "Loi du 20 juin 2018 Ordinaire N° 2018/0049/AN Portant Code de protection de la faune sauvage et réglementation de la chasse",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC202413/loi-ordinaire-n-2018-0049-an-portant-code-de-protection-de-l-gin-2018",
+   "file": "https://faolex.fao.org/docs/pdf/gui202413.pdf",
+   "text_layer": "born-digital",
+   "articles": 179
+  },
+  {
+   "id": "codes/code-des-investissements",
+   "kind": "loi",
+   "number": "L/2015/008/AN",
+   "date": "2015-05-25",
+   "title": "Loi L/2015/008/AN du 25 mai 2015 portant code des investissements de la République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC158573/loi-l-2015-008-an-du-25-mai-2015-portant-code-des-investisse-gin-2015",
+   "file": "https://faolex.fao.org/docs/pdf/gui158573.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 47
+  },
+  {
+   "id": "codes/code-du-travail",
+   "kind": "loi",
+   "number": "L/2014/072/CNT",
+   "date": "2014-01-10",
+   "title": "LOI N°L/2014/072/CNT Du 10 Janvier 2014 portant Code du travail",
+   "source": "https://apip.gov.gn/wp-content/uploads/2025/02/1735554306_CODE-DU-TRAVAIL.pdf",
+   "file": "https://apip.gov.gn/wp-content/uploads/2025/02/1735554306_CODE-DU-TRAVAIL.pdf",
+   "text_layer": "born-digital",
+   "articles": 496
+  },
+  {
+   "id": "codes/code-maritime",
+   "kind": "loi",
+   "number": "L/2019/012/AN",
+   "date": "2019-05-09",
+   "title": "Loi L/2019/012/AN du 09 mai 2019 portant Code maritime",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC216653/loi-l-2019-012-an-du-09-mai-2019-portant-code-maritime-gin-2019",
+   "file": "https://faolex.fao.org/docs/pdf/gui216653.pdf",
+   "text_layer": "born-digital",
+   "articles": 471
+  },
+  {
+   "id": "codes/code-minier",
+   "kind": "loi",
+   "number": "2011-06",
+   "date": "2011-09-09",
+   "title": "Loi n° 2011-06 du 9 septembre 2011 portant Code minier de la République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC202782/loi-n-2011-06-du-9-septembre-2011-portant-code-minier-de-la-gin-2011",
+   "file": "https://faolex.fao.org/docs/pdf/gui202782.pdf",
+   "text_layer": "born-digital",
+   "articles": 221
+  },
+  {
+   "id": "codes/code-pastoral",
+   "kind": "loi",
+   "number": "l/2024/008/CNT",
+   "date": "2024-02-07",
+   "title": "Loi ordinaire l/ 2024/008/CNT du 07 février 2024 portant Code pastoral en République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC229142/loi-ordinaire-l-2024-008-cnt-du-07-fevrier-2024-portant-code-gin-2024",
+   "file": "https://faolex.fao.org/docs/pdf/gui229142.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 112
+  },
+  {
+   "id": "codes/code-penal",
+   "kind": "loi",
+   "number": "98/036",
+   "date": "1998-12-31",
+   "title": "Loi Nº 98/036 du 31 décembre 1998 portant Code Pénal",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC210075/loi-n-98-036-du-31-decembre-1998-portant-code-penal-gin-1998",
+   "file": "https://faolex.fao.org/docs/pdf/gui210075.pdf",
+   "text_layer": "born-digital",
+   "articles": 608
+  },
+  {
+   "id": "decrets/1989/200-89-portant-regime-juridique-des-installations",
+   "kind": "decret",
+   "number": "200/PRG/SGG/89",
+   "date": "1989-11-08",
+   "title": "Décret n° 200/PRG/SGG/89 du 8 novembre 1989 portant régime juridique des «Installations classées pour la protection de l'Environnement»",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC018108/decret-n-200-prg-sgg-89-portant-regime-juridique-des-install-gin-1989",
+   "file": "https://faolex.fao.org/docs/pdf/gui18108.pdf",
+   "text_layer": "born-digital",
+   "articles": 28
+  },
+  {
+   "id": "decrets/1989/201-89-portant-preservation-du-milieu-marin-contre",
+   "kind": "decret",
+   "number": "201/PRG/SGG/89",
+   "date": "1989-11-08",
+   "title": "Décret n° 201/PRG/SGG/89 du 8 novembre 1989 portant préservation du milieu marin contre toutes formes de pollution",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC018111/decret-n-201-prg-sgg-89-portant-preservation-du-milieu-marin-gin-1989",
+   "file": "https://faolex.fao.org/docs/pdf/gui18111.pdf",
+   "text_layer": "born-digital",
+   "articles": 37
+  },
+  {
+   "id": "ordonnances/1985/321-portant-reorganisation-du-gouvernement-de-la",
+   "kind": "ordonnance",
+   "number": "321/PRG",
+   "date": "1985-12-22",
+   "title": "Ordonnance N°321/PRG du 22 Décembre 1985 portant réorganisation du Gouvernement de la Deuxième République; ORDONNE ARTICLE UNIQUE: Est approuvé le code de la protection et de la mise en valeur de l'Environnement de la République de Guinée annexé à la présente ordonnance",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC005726/ordonnance-n-045-prg-sgg-87-du-28-mai-1987-portant-code-de-l-gin-1987",
+   "file": "https://faolex.fao.org/docs/pdf/gui5726.pdf",
+   "text_layer": "born-digital",
+   "articles": 116
+  }
+ ]
+}

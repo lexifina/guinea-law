@@ -82,3 +82,44 @@ The commit messages are written by `build.py` from the source data.
 Model use at data-build time:
 - Claude Code (claude-opus-5-5) wrote Lexifina's code; no model wrote or edited legal text.
 - Claude Code (Claude Opus 5.5) wrote Lexifina's code. No model wrote, translated or summarised legal text; all text is extracted by code from the official PDF.
+
+## Runner, 2026-11-27
+
+`scripts/guinea-law/runner/gn_build.py` (Lexifina monorepo) added 156 acts; 393 candidate records were held. Pushes:
+94d6807, fb2a87a, 2df72d5, a9eb861, 06d2e31, bf44fea, 3c06563, 8fd0955, 435cce1.
+
+- Candidates: the FAOLEX records for Guinea (from FAOLEX's public sitemaps, 596 records, of which the lois, ordonnances,
+  décrets, arrêtés, codes and constitutions), the PDF links on official Guinean hosts other than the SGG listed in the
+  Hugging Face dataset endomorphosis/ipfs_guinea_laws (used as a list of addresses only; every file is fetched from
+  the official host), and WIPO Lex records.
+- Not used: journal-officiel.sgg.gov.gn and sgg.gov.gn. Their legal notice
+  (https://journal-officiel.sgg.gov.gn/fr/mentions-legales.html) forbids any reproduction "sans autorisation préalable et
+  expresse du Secrétariat général du Gouvernement"; the texts already here from that site (Constitution 2025, Charte,
+  Code civil) are unchanged. This is held for a decision.
+- Text: only PDFs with a text layer. Born-digital layers are used as they are; a layer the publisher laid over a scan is
+  used only when at least 93% of its tokens read as words and at least half its words are in a French legal
+  vocabulary, and is tagged `Text-source: publisher OCR`. No OCR was run by Lexifina. 52 acts carry that tag; 154
+  acts are secondary copies (`Source-status: secondary copy (...)`).
+- Dates: noon Africa/Conakry (UTC+0) on the date in the act's title (lois: the Assembly's adoption day that the number
+  carries; others: the day of signature), or the FAOLEX record's date of text when the title has none. The trailer
+  `In-force-basis` says which. Pre-1970 acts are stamped 1970-01-01 with the real day in the subject and `In-force`.
+- Layout: one pure-rename commit moved `code-civil/` to `codes/code-civil/<livre>/` (b26617f). A FAOLEX copy of the Code
+  civil committed by mistake (3d138fc) was removed by an appended correction (c591551). Other appended corrections:
+  7d81203 (a WIPO Lex file that is a 1995 compilation, not the 1987 ordonnance it was dated as), 018a651 and 6e05e17
+  (the Code des collectivités locales filed under a malformed name, re-added in codes/), 9e9c269 (a second record of
+  one décret, and a record whose date and number disagree); 373f2d7 renamed 16 folders `sn-<date>-<number>-...` to
+  `<number>-<subject>` (pure rename).
+- Case law: 61 OHADA decisions from Guinea (CCJA and one Cour d'appel de Conakry decision) went to the private
+  repository lexifina/guinea-law-caselaw, from the Hugging Face dataset Maathis-com/ohada-ccja-corpus (CC-BY-4.0),
+  decision text only.
+
+Held, by reason:
+- publisher OCR too noisy: 240
+- text layer unreadable: 102
+- no text layer: 30
+- no kind/number/date found on page: 7
+- duplicate of: 5
+- title not parsed: 5
+- no PDF: 2
+- duplicate of the Journal officiel Code civil already in the repository: 1
+- WIPO Lex copy is a Droit-Afrique compilation as amended in not the text: 1

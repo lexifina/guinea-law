@@ -873,6 +873,17 @@
    "articles": 17
   },
   {
+   "id": "codes/code-de-l-artisanat",
+   "kind": "loi",
+   "number": "",
+   "date": "1998-06-17",
+   "title": "Loi du 17 juin 1998 portant Code de l'artisanat",
+   "source": "https://apip.gov.gn/wp-content/uploads/2025/03/code-de-l-artisanat1.pdf",
+   "file": "https://apip.gov.gn/wp-content/uploads/2025/03/code-de-l-artisanat1.pdf",
+   "text_layer": "born-digital",
+   "articles": 35
+  },
+  {
    "id": "codes/code-de-l-eau",
    "kind": "loi",
    "number": "",
@@ -882,6 +893,17 @@
    "file": "https://faolex.fao.org/docs/pdf/gui4825.pdf",
    "text_layer": "born-digital",
    "articles": 62
+  },
+  {
+   "id": "codes/code-de-l-elevage-et-des-produits-animaux",
+   "kind": "loi",
+   "number": "L/95/046/CTRN",
+   "date": "1995-08-29",
+   "title": "Loi n° L/95/046/CTRN du 29 août 1995 portant Code de l'élevage et des produits animaux",
+   "source": "https://apip.gov.gn/wp-content/uploads/2025/03/CODE-DE-LELEVAGE-ET-DES-PRODUITS-ANIMAUX.pdf",
+   "file": "https://apip.gov.gn/wp-content/uploads/2025/03/CODE-DE-LELEVAGE-ET-DES-PRODUITS-ANIMAUX.pdf",
+   "text_layer": "born-digital",
+   "articles": 229
   },
   {
    "id": "codes/code-de-l-environnement",
@@ -981,6 +1003,17 @@
    "file": "https://apip.gov.gn/wp-content/uploads/2025/02/1735554306_CODE-DU-TRAVAIL.pdf",
    "text_layer": "born-digital",
    "articles": 496
+  },
+  {
+   "id": "codes/code-general-des-impots",
+   "kind": "loi",
+   "number": "L/2021/032/AN",
+   "date": "2022-01-01",
+   "title": "Loi ordinaire L/2021/032/AN portant Code général des impôts (promulguée par décret D/2021/236/PRG/SGG du 21 juillet 2021)",
+   "source": "https://www.itie-guinee.org/wp-content/uploads/2022/01/NOUVEAU-CODE-GENERAL-DES-IMPOTS.pdf",
+   "file": "https://www.itie-guinee.org/wp-content/uploads/2022/01/NOUVEAU-CODE-GENERAL-DES-IMPOTS.pdf",
+   "text_layer": "born-digital",
+   "articles": 17
   },
   {
    "id": "codes/code-maritime",
@@ -1575,6 +1608,28 @@
    "file": "https://faolex.fao.org/docs/pdf/gui241982.pdf",
    "text_layer": "born-digital",
    "articles": 15
+  },
+  {
+   "id": "lois/2005/2005-018-portant-modification-des-dispositions-de-la-loi-l",
+   "kind": "loi",
+   "number": "L/2005/018/AN",
+   "date": "2005-09-08",
+   "title": "Loi n° L/2005/018/AN du 8 septembre 2005 portant modification des dispositions de la loi L/92/016/CTRN du 2 juin 1992 relative à la réglementation générale des télécommunications",
+   "source": "https://apip.gov.gn/wp-content/uploads/2025/03/loi-l2005018an-modififiant-la-reglementation-generale-des-telecommunications1.pdf",
+   "file": "https://apip.gov.gn/wp-content/uploads/2025/03/loi-l2005018an-modififiant-la-reglementation-generale-des-telecommunications1.pdf",
+   "text_layer": "born-digital",
+   "articles": 58
+  },
+  {
+   "id": "lois/2005/2005-019-portant-modification-des-dispositions-de-la-loi-l",
+   "kind": "loi",
+   "number": "L/2005/019/AN",
+   "date": "2005-09-08",
+   "title": "Loi n° L/2005/019/AN du 8 septembre 2005 portant modification des dispositions de la loi L/95/018/CTRN du 18 mai 1995 portant réglementation des radiocommunications en République de Guinée",
+   "source": "https://apip.gov.gn/wp-content/uploads/2025/03/loi-l2005019an-modifiant-les-dispositions-de-la-loi-l95018ctrn-reglementant-les-radiocommunications1.pdf",
+   "file": "https://apip.gov.gn/wp-content/uploads/2025/03/loi-l2005019an-modifiant-les-dispositions-de-la-loi-l95018ctrn-reglementant-les-radiocommunications1.pdf",
+   "text_layer": "born-digital",
+   "articles": 93
   },
   {
    "id": "lois/2007/2006-010-relative-a-la-lutte-contre-le",

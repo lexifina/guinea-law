@@ -928,6 +928,17 @@
    "articles": 608
   },
   {
+   "id": "constitutions-anterieures/constitution-2010",
+   "kind": "constitution",
+   "number": "",
+   "date": "2010-05-07",
+   "title": "Constitution de la République de Guinée du 7 mai 2010",
+   "source": "https://gouvernement.gov.gn/images/constitution-guineenne-de-2010.pdf",
+   "file": "https://gouvernement.gov.gn/images/constitution-guineenne-de-2010.pdf",
+   "text_layer": "born-digital",
+   "articles": 162
+  },
+  {
    "id": "decisions/2017/2017-001-portant-creation-d-une-cellule-d-alerte-sur-les",
    "kind": "decision",
    "number": "D/2017/001/MPAEM/CAB/SGG",

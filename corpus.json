@@ -939,6 +939,17 @@
    "articles": 2
   },
   {
+   "id": "codes/code-revise-des-collectivites-locales",
+   "kind": "loi",
+   "number": "L/2017/0040/AN",
+   "date": "2017-05-26",
+   "title": "Loi n° L/2017/0040/AN du 26 mai 2017 Portant code révisé des collectivités locales de la République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC219608/l-2017-n-0040-an-portant-code-revise-des-collectivites-local-gin-2017",
+   "file": "https://faolex.fao.org/docs/pdf/gui219608.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 581
+  },
+  {
    "id": "constitutions-anterieures/constitution-2010",
    "kind": "constitution",
    "number": "",

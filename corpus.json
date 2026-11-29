@@ -26,6 +26,17 @@
    "articles": 3
   },
   {
+   "id": "arretes/1995/95-4859-portant-instructions-relatives-au-bornage-des",
+   "kind": "arrete",
+   "number": "A/95/4859/MUHMCAB",
+   "date": "1995-10-12",
+   "title": "Arrêté n° A/95/4859/MUHMCAB du 12 octobre 1995 portant instructions relatives au bornage des immeubles",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC016262/arrete-a-95-4859-muhmcab-portant-instructions-relatives-au-b-gin-1995",
+   "file": "https://faolex.fao.org/docs/pdf/gui16262.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 11
+  },
+  {
    "id": "arretes/1995/95-6822-instituant-le-controle-phytosanitaire-des",
    "kind": "arrete",
    "number": "95/6822/MAEF/SGG",
@@ -70,6 +81,28 @@
    "articles": 15
   },
   {
+   "id": "arretes/1999/sn-0520-no-a-99-2614-matd-portant-agrement-de-l",
+   "kind": "arrete",
+   "number": "",
+   "date": "1999-05-20",
+   "title": "Arrêté du 20 mai 1999 nº A/99/2614/MATD portant agrément de l'association pour l'hygiène des consommateurs et des vendeurs",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC036540/arrete-n-a-99-2614-matd-portant-agrement-de-l-association-po-gin-1999",
+   "file": "https://faolex.fao.org/docs/pdf/gui36540.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 5
+  },
+  {
+   "id": "arretes/2000/2000-4557-portant-modalites-d-application-de-la-loi-l-2000",
+   "kind": "arrete",
+   "number": "A/2000/4557/MEF/MAE/MPA/SGG",
+   "date": "2000-10-17",
+   "title": "Arrêté conjoint n° A/2000/4557/MEF/MAE/MPA/SGG du 17 octobre 2000 portant modalités d'application de la loi L/2000/11/AN portant création de centimes additionnels au profit de la chambre nationale d'agriculture de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC036541/arrete-conjoint-a-2000-4557-mef-mae-mpa-sgg-portant-modalite-gin-2000",
+   "file": "https://faolex.fao.org/docs/pdf/gui36541.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 11
+  },
+  {
    "id": "arretes/2000/2000-576-portant-organisation-et",
    "kind": "arrete",
    "number": "",
@@ -100,6 +133,28 @@
    "source": "https://faolex.fao.org/en/documents/LEX-FAOC177530/arrete-n-a-2003-880-muh-cab-du-19-fevrier-2003-fixant-les-pr-gin-2003",
    "file": "https://faolex.fao.org/docs/pdf/gui177530.pdf",
    "text_layer": "born-digital",
+   "articles": 7
+  },
+  {
+   "id": "arretes/2004/2004-3036-portant-suspension-de-des-exportations-de-riz",
+   "kind": "arrete",
+   "number": "A/2004/3036/MCIPME/MEFG/SGG",
+   "date": "2004-05-20",
+   "title": "Arrêté n° A/2004/3036/MCIPME/MEFG/SGG du 20 mai 2004 portant suspension de des exportations de riz",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC080919/arrete-a-2004-3036-mcipme-mefg-sgg-portant-suspension-de-des-gin-2004",
+   "file": "https://faolex.fao.org/docs/pdf/gui80919.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 4
+  },
+  {
+   "id": "arretes/2006/2006-3390-portant-homologation-des-tarifs-de-prestations-de",
+   "kind": "arrete",
+   "number": "A/2006/3390/MT/SGG",
+   "date": "2006-07-14",
+   "title": "Arrêté n° A/2006/3390/MT/SGG du 14 juillet 2006 portant homologation des tarifs de prestations de service au profit de l'Agence de navigation maritime",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC080892/arrete-a-2006-3390-mt-sgg-portant-homologation-des-tarifs-de-gin-2006",
+   "file": "https://faolex.fao.org/docs/pdf/gui80892.pdf",
+   "text_layer": "publisher-ocr",
    "articles": 7
   },
   {
@@ -136,6 +191,17 @@
    "articles": 53
   },
   {
+   "id": "arretes/2013/2013-047-portant-attributions-organisation-et",
+   "kind": "arrete",
+   "number": "A/2013/047/SG-PRG/CA/SGG",
+   "date": "2013-01-23",
+   "title": "Arrêté A/2013/047/SG-PRG/CA/SGG du 23 janvier 2013, portant attributions, organisation et fonctionnement de l'Agence du Service Civique d'Action pour le Développement (ASCAD)",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC173352/arrete-a-2013-047-sg-prg-ca-sgg-du-23-janvier-2013-portant-a-gin-2013",
+   "file": "https://faolex.fao.org/docs/pdf/gui173352.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 49
+  },
+  {
    "id": "arretes/2013/2013-048-portant-statut-du-volontaire-du-service-civique-d",
    "kind": "arrete",
    "number": "AC/2013/048/SGPRG/MJEJS/CAB/SGG",
@@ -145,6 +211,17 @@
    "file": "https://faolex.fao.org/docs/pdf/gui173623.pdf",
    "text_layer": "born-digital",
    "articles": 19
+  },
+  {
+   "id": "arretes/2013/2013-2074-portant-creation-attributions-composition-et",
+   "kind": "arrete",
+   "number": "A/2013/2074/MC/SGG",
+   "date": "2013-05-13",
+   "title": "Arrêté A/2013/2074/MC/SGG du 13 mai 2013, portant création, attributions, composition et fonctionnement du comité national AGOA en République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC173678/arrete-a-2013-2074-mc-sgg-du-13-mai-2013-portant-creation-at-gin-2013",
+   "file": "https://faolex.fao.org/docs/pdf/gui173678.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 11
   },
   {
    "id": "arretes/2013/2013-210-portant-ancrage-institutionnel-du-corps",
@@ -1005,6 +1082,28 @@
    "articles": 496
   },
   {
+   "id": "codes/code-foncier-et-domanial",
+   "kind": "ordonnance",
+   "number": "",
+   "date": "1992-03-30",
+   "title": "Ordonnance du 30 mars 1992 0/92/019 portant Code foncier et domanial",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC005569/ordonnance-0-92-019-portant-code-foncier-et-domanial-gin-1992",
+   "file": "https://faolex.fao.org/docs/pdf/gui5569.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 188
+  },
+  {
+   "id": "codes/code-forestier",
+   "kind": "loi",
+   "number": "",
+   "date": "1999-06-22",
+   "title": "Loi du 22 juin 1999 nº L99/013/AN adoptant et promulgant la loi portant code forestier",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC017184/loi-n-l99-013-an-adoptant-et-promulgant-la-loi-portant-code-gin-1999",
+   "file": "https://faolex.fao.org/docs/pdf/gui17184.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 124
+  },
+  {
    "id": "codes/code-general-des-impots",
    "kind": "loi",
    "number": "L/2021/032/AN",
@@ -1104,6 +1203,17 @@
    "articles": 6
   },
   {
+   "id": "decrets/1989/086-89-fixant-les-statuts-de-l-institut-de-recherche",
+   "kind": "decret",
+   "number": "086/PRG/SGG/89",
+   "date": "1989-04-13",
+   "title": "Décret n° 086/PRG/SGG/89 du 13 avril 1989 fixant les statuts de l'institut de recherche agronomique de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC018817/decret-n-086-prg-sgg-89-fixant-les-statuts-de-l-institut-de-gin-1989",
+   "file": "https://faolex.fao.org/docs/pdf/gui18817.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 81
+  },
+  {
    "id": "decrets/1989/200-89-portant-regime-juridique-des-installations",
    "kind": "decret",
    "number": "200/PRG/SGG/89",
@@ -1126,6 +1236,83 @@
    "articles": 37
   },
   {
+   "id": "decrets/1989/227-89-portant-application-du-code-forestier",
+   "kind": "decret",
+   "number": "227/PRG/SGG/89",
+   "date": "1989-12-20",
+   "title": "Décret n° 227/PRG/SGG/89 du 20 décembre 1989 portant application du Code forestier",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC001977/decret-n-227-prg-sgg-89-portant-application-du-code-forestie-gin-1989",
+   "file": "https://faolex.fao.org/docs/pdf/gui1977.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 61
+  },
+  {
+   "id": "decrets/1992/92-228-portant-creation-organisation-et-fonctionnement",
+   "kind": "decret",
+   "number": "92-228",
+   "date": "1992-09-03",
+   "title": "Décret n° 92-228 du 3 septembre 1992 portant création, organisation et fonctionnement du Centre national de surveillance et de protection des pêches",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC004408/decret-n-92-228-portant-creation-organisation-et-fonctionnem-gin-1992",
+   "file": "https://faolex.fao.org/docs/pdf/gui4408.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 16
+  },
+  {
+   "id": "decrets/1992/sn-0903-no-d-92-238-portant-creation-organisation-et",
+   "kind": "decret",
+   "number": "",
+   "date": "1992-09-03",
+   "title": "Décret du 3 septembre 1992 nº D/92/238 portant création, organisation et fonctionnement du Centre national des sciences halieutiques de Boussoura, CNSHB",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC004006/decret-n-d-92-238-portant-creation-organisation-et-fonctionn-gin-1992",
+   "file": "https://faolex.fao.org/docs/pdf/gui4006.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 26
+  },
+  {
+   "id": "decrets/1994/sn-1207-no-d-94-180-prg-sgg-portant-creation-attributions",
+   "kind": "decret",
+   "number": "",
+   "date": "1994-12-07",
+   "title": "Décret du 7 décembre 1994 nº D/94/180/PRG/SGG portant création, attributions et organisation du bureau de la conservation foncière",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC007414/decret-n-d-94-180-prg-sgg-portant-creation-attributions-et-o-gin-1994",
+   "file": "https://faolex.fao.org/docs/pdf/gui7414.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 12
+  },
+  {
+   "id": "decrets/1995/sn-1031-no-d-95-303-prg-sgg-portant-statut-du-centre",
+   "kind": "decret",
+   "number": "",
+   "date": "1995-10-31",
+   "title": "Décret du 31 octobre 1995 nº D/95/303/PRG/SGG portant statut du Centre national de surveillance et de protection des pêches (CNSP)",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC007431/decret-n-d-95-303-prg-sgg-portant-statut-du-centre-national-gin-1995",
+   "file": "https://faolex.fao.org/docs/pdf/gui7431.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 55
+  },
+  {
+   "id": "decrets/1997/97-018-portant-repartition-des-amendes-percues-au-titre",
+   "kind": "decret",
+   "number": "D/97/018/PRG/SGG",
+   "date": "1997-02-19",
+   "title": "Décret n° D/97/018/PRG/SGG du 19 février 1997 portant répartition des amendes perçues au titre des infractions du Code de la pêche maritime",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC013845/decret-d-97-018-prg-sgg-portant-repartition-des-amendes-perc-gin-1997",
+   "file": "https://faolex.fao.org/docs/pdf/gui13845.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "decrets/1997/97-214-instituant-le-mandat-sanitaire-veterinaire",
+   "kind": "decret",
+   "number": "D/97/214/PRG/SGG",
+   "date": "1997-09-23",
+   "title": "Décret n° D/97/214/PRG/SGG du 23 septembre 1997 Instituant le mandat sanitaire vétérinaire",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC013859/decret-d-97-214-prg-sgg-instituant-le-mandat-sanitaire-veter-gin-1997",
+   "file": "https://faolex.fao.org/docs/pdf/gui13859.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 7
+  },
+  {
    "id": "decrets/1997/97-227-portant-reglementation-generale-de-mise-en-oeuvre",
    "kind": "decret",
    "number": "D/97/227/PRG/SGG",
@@ -1135,6 +1322,17 @@
    "file": "https://faolex.fao.org/docs/pdf/gui13863.pdf",
    "text_layer": "publisher-ocr",
    "articles": 45
+  },
+  {
+   "id": "decrets/1997/97-286-portant-organisation-et-modalites-de",
+   "kind": "decret",
+   "number": "D/97/286/PRG/SGG",
+   "date": "1997-12-24",
+   "title": "Décret n° D/97/286/PRG/SGG du 24 décembre 1997 portant organisation et modalités de fonctionnement du Fonds de sauvegarde de l'environnement",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC013866/decret-d-97-286-prg-sgg-portant-organisation-et-modalites-de-gin-1997",
+   "file": "https://faolex.fao.org/docs/pdf/gui13866.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 7
   },
   {
    "id": "decrets/1997/98-portant-organisation-et-fonctionnement",
@@ -1167,6 +1365,28 @@
    "source": "https://faolex.fao.org/en/documents/LEX-FAOC147192/arrete-n-5029-mpa-sgg-2000-portant-approbation-du-manuel-de-gin-2000",
    "file": "https://faolex.fao.org/docs/pdf/gui147192.pdf",
    "text_layer": "born-digital",
+   "articles": 4
+  },
+  {
+   "id": "decrets/2002/2003-4-portant-creation-et-organisation-de-la-commission",
+   "kind": "decret",
+   "number": "D/2003/4/PRG/SGG",
+   "date": "2002-01-20",
+   "title": "Décret n° D/2003/4/PRG/SGG du 20 janvier 2002 portant création et organisation de la Commission nationale de sécurité sanitaire et de la qualité des aliments (CNSSA) en République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC042143/decret-d-2003-4-prg-sgg-portant-creation-et-organisation-de-gin-2002",
+   "file": "https://faolex.fao.org/docs/pdf/gui42143.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 8
+  },
+  {
+   "id": "decrets/2003/sn-0808-no-d-2003-72-prg-sgg-portant-creation-d-une",
+   "kind": "decret",
+   "number": "",
+   "date": "2003-08-08",
+   "title": "Décret du 8 août 2003 nº D/2003/72/PRG/SGG portant création d'une direction nationale des pistes rurales (DNPR)",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC042173/decret-n-d-2003-72-prg-sgg-portant-creation-d-une-direction-gin-2003",
+   "file": "https://faolex.fao.org/docs/pdf/gui42173.pdf",
+   "text_layer": "publisher-ocr",
    "articles": 4
   },
   {
@@ -1214,6 +1434,17 @@
    "articles": 12
   },
   {
+   "id": "decrets/2012/2012-048-portant-organisation-et-modalites-de",
+   "kind": "decret",
+   "number": "D/2012/048/PRG/EGG",
+   "date": "2012-03-30",
+   "title": "Décret D/2012/048/PRG/EGG du 30 mars 2012, portant organisation et modalités de fonctionnement du fonds spécial d’investissement",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC173954/decret-d-2012-048-prg-egg-du-30-mars-2012-portant-organisati-gin-2012",
+   "file": "https://faolex.fao.org/docs/pdf/gui173954.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 36
+  },
+  {
    "id": "decrets/2012/2012-1081-portant-creation",
    "kind": "decret",
    "number": "",
@@ -1234,6 +1465,17 @@
    "file": "https://faolex.fao.org/docs/pdf/gui158552.pdf",
    "text_layer": "born-digital",
    "articles": 9
+  },
+  {
+   "id": "decrets/2013/2013-030-portant-creation-attributions-et-organisation-du",
+   "kind": "decret",
+   "number": "D/2013/030/PRG/SGG",
+   "date": "2013-02-08",
+   "title": "Décret D/2013/030/PRG/SGG du 08 février 2013, portant création, attributions et organisation du bureau de suivi et d'appui de la Présidence (BSAP)",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC173624/decret-d-2013-030-prg-sgg-du-08-fevrier-2013-portant-creatio-gin-2013",
+   "file": "https://faolex.fao.org/docs/pdf/gui173624.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 11
   },
   {
    "id": "decrets/2013/2013-038-portant-creation-de-la-reserve-naturelle",
@@ -1258,6 +1500,17 @@
    "articles": 12
   },
   {
+   "id": "decrets/2013/2013-051-portant-rectificatif-du-decret-d-2011-303-prg-sgg",
+   "kind": "decret",
+   "number": "D/2013/051/PRG/SGG",
+   "date": "2013-03-13",
+   "title": "Décret D/2013/051/PRG/SGG du 13 mars 2013, portant rectificatif du décret D/2011/303/PRG/ SGG du 19 décembre 2011, portant statut du fonds de développement social et de la solidarité",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC173646/decret-d-2013-051-prg-sgg-du-13-mars-2013-portant-rectificat-gin-2013",
+   "file": "https://faolex.fao.org/docs/pdf/gui173646.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 57
+  },
+  {
    "id": "decrets/2013/2013-069-portant-attributions-et-organisation-du-ministere",
    "kind": "decret",
    "number": "D/2013/069/PRG/SGG",
@@ -1267,6 +1520,17 @@
    "file": "https://faolex.fao.org/docs/pdf/gui173672.pdf",
    "text_layer": "born-digital",
    "articles": 12
+  },
+  {
+   "id": "decrets/2013/2013-097-reglementant-l-immatriculation-des-vehicules",
+   "kind": "decret",
+   "number": "D/2013/097/PRG/SGG",
+   "date": "2013-05-23",
+   "title": "Décret D/2013/097/PRG/SGG du 23 mai 2013, réglementant l'immatriculation des véhicules automobiles, des tracteurs routiers, des machines agricoles, des engins de travaux publics, des engins miniers, des cyclomoteurs et des motocycles",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC173642/decret-d-2013-097-prg-sgg-du-23-mai-2013-reglementant-l-imma-gin-2013",
+   "file": "https://faolex.fao.org/docs/pdf/gui173642.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 13
   },
   {
    "id": "decrets/2013/2013-098-portant-fixation-des-modalites-de-mise-en-uvre-d",
@@ -1302,6 +1566,50 @@
    "articles": 40
   },
   {
+   "id": "decrets/2013/2013-156-portant-creation-du-comite-national-du-comite",
+   "kind": "decret",
+   "number": "D/2013/156/PRG/SGG",
+   "date": "2013-11-28",
+   "title": "Décret D/2013/156/PRG/SGG du 28 novembre 2013, portant création du Comité national du Comité permanent inter Etats de lutte contre la sécheresse au Sahel (CONACILSS)",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC173931/decret-d-2013-156-prg-sgg-du-28-novembre-2013-portant-creati-gin-2013",
+   "file": "https://faolex.fao.org/docs/pdf/gui173931.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 13
+  },
+  {
+   "id": "decrets/2014/2014-006-portant-instauration-d-un-regime-de-surveillance",
+   "kind": "decret",
+   "number": "D/2014/006/PRG/SGG",
+   "date": "2014-01-06",
+   "title": "Décret D/2014/006/PRG/SGG du 06 janvier 2014, portant instauration d'un régime de surveillance par satellite et de surveillance aérienne des pêches",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC174175/decret-d-2014-006-prg-sgg-du-06-janvier-2014-portant-instaur-gin-2014",
+   "file": "https://faolex.fao.org/docs/pdf/gui174175.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 8
+  },
+  {
+   "id": "decrets/2014/2014-007-portant-obligation-d-equipement-en-dispositif-de",
+   "kind": "decret",
+   "number": "D/2014/007/PRG/SGG",
+   "date": "2014-01-06",
+   "title": "Décret D/2014/007/PRG/SGG du 06 janvier 2014, portant obligation d'équipement en dispositif de repérage par satellite des navires de pêche",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC174176/decret-d-2014-007-prg-sgg-du-06-janvier-2014-portant-obligat-gin-2014",
+   "file": "https://faolex.fao.org/docs/pdf/gui174176.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 11
+  },
+  {
+   "id": "decrets/2014/2014-008-fixant-les-regles-applicables-aux-operations-de",
+   "kind": "decret",
+   "number": "D/2014/008/PRGISGG",
+   "date": "2014-01-07",
+   "title": "Décret D/2014/008/PRGISGG du 07 janvier 2014, fixant les règles applicables aux opérations de transbordement et de débarquement des captures et des produits de la pêche",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC174177/decret-d-2014-008-prgisgg-du-07-janvier-2014-fixant-les-regl-gin-2014",
+   "file": "https://faolex.fao.org/docs/pdf/gui174177.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 10
+  },
+  {
    "id": "decrets/2014/2014-016-portant-determination-des-amendes-applicables-aux",
    "kind": "decret",
    "number": "D/2014/016/PRG/SGG",
@@ -1333,6 +1641,28 @@
    "file": "https://faolex.fao.org/docs/pdf/gui174189.pdf",
    "text_layer": "born-digital",
    "articles": 18
+  },
+  {
+   "id": "decrets/2014/2014-205-portant-suspension-des-commissions-foncieres-et",
+   "kind": "decret",
+   "number": "D/2014/205/PRG/SGG",
+   "date": "2014-09-19",
+   "title": "Décret D/2014/205/PRG/SGG du 19 septembre 2014, portant suspension des commissions foncières et domaniales",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC174016/decret-d-2014-205-prg-sgg-du-19-septembre-2014-portant-suspe-gin-2014",
+   "file": "https://faolex.fao.org/docs/pdf/gui174016.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 3
+  },
+  {
+   "id": "decrets/2015/2015-044-portant-creation-attributions-organisation-et",
+   "kind": "decret",
+   "number": "D/2015/044/PRG/SGG",
+   "date": "2015-03-27",
+   "title": "Décret D/2015/044/PRG/SGG du 27 mars 2015, portant création, attributions, organisation et fonctionnement des bureaux de stratégie et de développement (BSD)",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC174462/decret-d-2015-044-prg-sgg-du-27-mars-2015-portant-creation-a-gin-2015",
+   "file": "https://faolex.fao.org/docs/pdf/gui174462.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 10
   },
   {
    "id": "decrets/2015/2015-07-portant-mise-en-place-d-un-systeme-de-traitement",
@@ -1610,6 +1940,94 @@
    "articles": 15
   },
   {
+   "id": "lois/1995/sn-0515-no-l-95-13-ctrn-portant-code-de-la-peche-maritime",
+   "kind": "loi",
+   "number": "",
+   "date": "1995-05-15",
+   "title": "Loi du 15 mai 1995 nº L/95/13/CTRN portant Code de la pêche maritime",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC004582/loi-n-l-95-13-ctrn-portant-code-de-la-peche-maritime-gin-1995",
+   "file": "https://faolex.fao.org/docs/pdf/gui4582.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 72
+  },
+  {
+   "id": "lois/1996/96-007-portant-organisation-de-la-peche-continentale-en",
+   "kind": "loi",
+   "number": "L/96/007/AN",
+   "date": "1996-07-22",
+   "title": "Loi n° L/96/007/AN du 22 juillet 1996 portant organisation de la pêche continentale en République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC006554/loi-l-96-007-an-portant-organisation-de-la-peche-continental-gin-1996",
+   "file": "https://faolex.fao.org/docs/pdf/gui6554.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 48
+  },
+  {
+   "id": "lois/1996/96-009-relative-a-la-gestion-des-catastrophes-naturelles",
+   "kind": "loi",
+   "number": "L/96/009",
+   "date": "1996-07-22",
+   "title": "Loi n° L/96/009 du 22 juillet 1996 relative à la gestion des catastrophes naturelles et anthropiques en République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC009041/loi-l-96-009-relative-a-la-gestion-des-catastrophes-naturell-gin-1996",
+   "file": "https://faolex.fao.org/docs/pdf/gui9041.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 23
+  },
+  {
+   "id": "lois/1996/sn-0722-no-l-96-010-an-portant-reglementation-des-taxes-a",
+   "kind": "loi",
+   "number": "",
+   "date": "1996-07-22",
+   "title": "Loi du 22 juillet 1996 nº L/96/010/An portant réglementation des taxes à la pollution applicables aux établissements classés",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC009042/loi-n-l-96-010-an-portant-reglementation-des-taxes-a-la-poll-gin-1996",
+   "file": "https://faolex.fao.org/docs/pdf/gui9042.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 7
+  },
+  {
+   "id": "lois/1997/97-005-portant-loi-de-finances-pour-1997",
+   "kind": "loi",
+   "number": "L/97/005/AN",
+   "date": "1997-03-20",
+   "title": "Loi n° L/97/005/AN du 20 mars 1997 portant loi de finances pour 1997",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC013850/loi-l-97-005-an-portant-loi-de-finances-pour-1997-gin-1997",
+   "file": "https://faolex.fao.org/docs/pdf/gui13850.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 50
+  },
+  {
+   "id": "lois/1997/sn-1209-no-l-97-038-an-adoptant-et-promulguant-le-code-de",
+   "kind": "loi",
+   "number": "",
+   "date": "1997-12-09",
+   "title": "Loi du 9 décembre 1997 nº L/97-038/AN adoptant et promulguant le Code de protection de la faune sauvage et réglementation de la chasse",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC012733/loi-n-l-97-038-an-adoptant-et-promulguant-le-code-de-protect-gin-1997",
+   "file": "https://faolex.fao.org/docs/pdf/gui12733.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 8
+  },
+  {
+   "id": "lois/2004/2004-020-adoptant-et-promulgant-la-loi-portant-repression",
+   "kind": "loi",
+   "number": "L/2004/020/AN",
+   "date": "2004-11-10",
+   "title": "Loi n° L/2004/020/AN du 10 novembre 2004 adoptant et promulgant la loi portant répression des infractions relatives à la qualité des produits pétroliers et à la sécurité des installations pétrolières",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC072572/loi-l-2004-020-an-adoptant-et-promulgant-la-loi-portant-repr-gin-2004",
+   "file": "https://faolex.fao.org/docs/pdf/gui72572.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 1
+  },
+  {
+   "id": "lois/2005/2005-014-adoptant-et-promulgant-la-loi-regissant-les",
+   "kind": "loi",
+   "number": "L/2005/014/AN",
+   "date": "2005-07-04",
+   "title": "Loi n° L/2005/014/AN du 4 juillet 2005 adoptant et promulgant la loi régissant les groupements économiques à caractère coopératif, les mutuelles à caractère non financier et les coopératives",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC060391/loi-l-2005-014-an-adoptant-et-promulgant-la-loi-regissant-le-gin-2005",
+   "file": "https://faolex.fao.org/docs/pdf/gui60391.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 55
+  },
+  {
    "id": "lois/2005/2005-018-portant-modification-des-dispositions-de-la-loi-l",
    "kind": "loi",
    "number": "L/2005/018/AN",
@@ -1762,6 +2180,28 @@
    "file": "https://faolex.fao.org/docs/pdf/gui177532.pdf",
    "text_layer": "born-digital",
    "articles": 7
+  },
+  {
+   "id": "ordonnances/1989/075-89-portant-police-sanitaire-des-animaux-en",
+   "kind": "ordonnance",
+   "number": "075/PRG/SGG/89",
+   "date": "1989-12-12",
+   "title": "Ordonnance n° 075/PRG/SGG/89 du 12 décembre 1989 portant police sanitaire des animaux en République de Guinée",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC003488/ordonnance-n-075-prg-sgg-89-portant-police-sanitaire-des-ani-gin-1989",
+   "file": "https://faolex.fao.org/docs/pdf/gui3488.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 21
+  },
+  {
+   "id": "ordonnances/1989/076-89-portant-reglementation-de-la-pharmacie-veterinaire",
+   "kind": "ordonnance",
+   "number": "076/PRG/SGG/89",
+   "date": "1989-12-12",
+   "title": "Ordonnance n° 076/PRG/SGG/89 du 12 décembre 1989 portant réglementation de la pharmacie vétérinaire",
+   "source": "https://faolex.fao.org/en/documents/LEX-FAOC003489/ordonnance-n-076-prg-sgg-89-portant-reglementation-de-la-pha-gin-1989",
+   "file": "https://faolex.fao.org/docs/pdf/gui3489.pdf",
+   "text_layer": "publisher-ocr",
+   "articles": 26
   },
   {
    "id": "ordonnances/2008/006-2008-portant-creation-d-un-poste-de-premier-ministre",

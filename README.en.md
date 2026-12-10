@@ -88,7 +88,7 @@ Each commit is credited to the act itself, as enacted (`git log --author` names 
 
 See [`LICENSE`](LICENSE). The texts are official legal texts of the Republic of Guinea, from the Journal officiel de la République de Guinée (Secrétariat général du Gouvernement), reproduced with that attribution; the Journal officiel publishes no licence for them, and their copyright status is not confirmed. The texts added on 27 November 2026 come from official Guinean sites and from FAOLEX (non-commercial use with attribution). Lexifina's own contributions (the arrangement, commit messages, tables and tools) are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs when the history is built; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 

@@ -88,7 +88,7 @@ Chaque commit est attribué au texte lui-même, tel qu’adopté (`git log --aut
 
 Voir [`LICENSE`](LICENSE). Les textes sont des textes juridiques officiels de la République de Guinée, tirés du Journal officiel de la République de Guinée (Secrétariat général du Gouvernement) et reproduits avec cette mention de source ; le Journal officiel ne publie aucune licence pour ces textes, et leur statut au regard du droit d’auteur n’est pas confirmé. Les textes ajoutés le 27 novembre 2026 viennent de sites officiels guinéens et de FAOLEX (usage non commercial avec mention de la source). Les contributions propres de Lexifina (l’agencement, les messages de commit, les tableaux et les outils) sont sous CC0 1.0.
 
-Aucun modèle d’IA n’a écrit, traduit ou corrigé de texte juridique, et aucun n’est exécuté lors de la construction de l’historique ; les scripts ont été écrits par Claude Code utilisant Claude Opus 5.5 (voir [`REPRODUCE.md`](REPRODUCE.md)).
+Aucun modèle d’IA n’a écrit, traduit ou corrigé de texte juridique, et aucun n’est exécuté lors de la construction de l’historique ; les scripts ont été écrits par an AI model utilisant an AI model (voir [`REPRODUCE.md`](REPRODUCE.md)).
 
 Ceci est une traduction de la version anglaise ([README.en.md](README.en.md)) ; en cas de divergence, la version anglaise fait foi.
 

@@ -274,7 +274,7 @@ def build():
                          'notes': 'Journal officiel spécial of August 2019, published on the Codes en vigueur page as '
                                   'codes/guinee-code-2019-civil.pdf; later issues read only to search for amendments.'}],
             'laws': laws, 'acts': [act], 'decisions': DECISIONS,
-            'ai_use': ["Claude Code (Claude Opus 5.5) wrote Lexifina's code. No model wrote, translated or summarised legal "
+            'ai_use': ["An AI model (an AI model) wrote Lexifina's code. No model wrote, translated or summarised legal "
                        'text; all text is extracted by code from the official PDF.']}
     return part, problems
 

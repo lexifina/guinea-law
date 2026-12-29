@@ -15,7 +15,7 @@ Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git h
 
 **Why one version each.** The Journal officiel publishes each issue as a PDF and no consolidated or dated versions, so a history is rebuilt by applying each amending law in turn. No law amending any of the three has been found, so each is its text as enacted.
 
-Each act has its own folder of article files: `constitution/`, `charte-de-la-transition/`, `codes/<code>/` and `lois/<year>/<number>-<subject>/` (likewise `ordonnances/`, `decrets/`, `arretes/`) (`constitution/art-044.md` is Article 44 of the Constitution, the President's term of office; `codes/code-civil/dispositions-preliminaires/art-0001.md` is Article 1 of the Code civil, whose articles are filed by livre). The Constitution and the Charte have their preambles in `preambule.md`, and [`codes/code-civil/plan.md`](codes/code-civil/plan.md) lists the Code civil's headings, each with the first article under it.
+Each act has its own folder of article files: `constitution/`, `textes-constitutionnels/charte-de-la-transition/`, `codes/<code>/` and `lois/<year>/<number>-<subject>/` (likewise `ordonnances/`, `decrets/`, `arretes/`) (`constitution/art-044.md` is Article 44 of the Constitution, the President's term of office; `codes/code-civil/dispositions-preliminaires/art-0001.md` is Article 1 of the Code civil, whose articles are filed by livre). The Constitution and the Charte have their preambles in `preambule.md`, and [`codes/code-civil/plan.md`](codes/code-civil/plan.md) lists the Code civil's headings, each with the first article under it.
 
 The text is in French, as the Journal officiel prints it. An English translation is not part of this record.
 
